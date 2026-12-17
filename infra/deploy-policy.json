@@ -1,0 +1,12 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {"Sid": "ListSiteBucket", "Effect": "Allow", "Action": ["s3:ListBucket"],
+     "Resource": "arn:aws:s3:::__BUCKET__"},
+    {"Sid": "WriteSiteObjects", "Effect": "Allow", "Action": ["s3:GetObject", "s3:PutObject", "s3:DeleteObject"],
+     "Resource": "arn:aws:s3:::__BUCKET__/*"},
+    {"Sid": "InvalidateSiteCache", "Effect": "Allow", "Action": ["cloudfront:CreateInvalidation", "cloudfront:GetInvalidation", "cloudfront:GetDistribution"],
+     "Resource": "arn:aws:cloudfront::__ACCOUNT__:distribution/__DIST__"},
+    {"Sid": "FindDistribution", "Effect": "Allow", "Action": ["cloudfront:ListDistributions"], "Resource": "*"}
+  ]
+}

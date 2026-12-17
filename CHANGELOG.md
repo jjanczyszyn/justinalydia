@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Block AI crawlers: robots.txt, noai/noimageai tags on every page, and a 404 page. Add the code to host the site on Amazon CloudFront (private S3 bucket with Origin Access Control, bot-blocking CloudFront Function, security headers with CSP, least-privilege deploy role, reversible DNS switch) and a fleet script that adds the same bot block and baseline security to every CloudFront site. See docs/aws-move.md. Nothing in AWS changes until those scripts are run on the laptop.
+
 - Add a "What I'm learning" section after Worlds (Catalan, Mandarin, drone flying), and host copies of the Catalan and Mandarin courses at /learning/catalan/ and /learning/mandarin/ (lesson 0 is each index; lessons link to each other; progress stays in the visitor's browser).
 
 - Remove the /ciis redirect to the CIIS course WhatsApp group.

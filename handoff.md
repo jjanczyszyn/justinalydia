@@ -4,6 +4,8 @@
 `justinalydia` = the personal landing page at **justinalydia.com** (single `index.html`, elegant static site). This is the `main/` directory of the local `~/Documents/REPOS/justinalydia` workspace, which also holds sibling site folders (`ai`, `blindfolded`, `coach-justinalydia`, `cuddles-justinalydia`, `drone`, `relating-lab`) — each its own site. The outer folder is NOT a git repo; each site is.
 
 ## Deploy / ops
+- **Moving to Amazon (Dec 2026):** code for S3 + CloudFront hosting is in `infra/`, `scripts/`, steps in `docs/aws-move.md`. Until `scripts/switch-dns.py apply` has run, the live site is still GitHub Pages. After it, merges go live only via `scripts/publish.sh`.
+- Lessons under `learning/` are copied from the course sources by `/mnt/project-files/site-learning/sync.py` (in Claude Duet); re-run it, then PR.
 - **justinalydia.com**: GitHub Pages from `main` branch, repo `jjanczyszyn/justinalydia`, root `/`. Push to `main` → Pages rebuilds (~1 min). No CI. Verify: `gh api repos/jjanczyszyn/justinalydia/pages/builds/latest`.
 - Convention: land every change via PR + `CHANGELOG.md` entry, squash-merge, never commit to `main` directly.
 - Favicon gotcha (fixed): `index.html` used to have TWO `<link rel="icon">` tags; the last wins. Keep it to ONE, pointing at `favicon.svg`.
