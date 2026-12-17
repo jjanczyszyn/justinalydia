@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mandarin 0: Sounds and pinyin</title>
+<meta name="claude:search" content="A beginner Mandarin pronunciation lesson that plays as a guided 15-minute audio session: the four tones with pitch diagrams, every consonant and vowel ending with audio, a Polish-to-pinyin sound map marked exact or close, tongue diagrams for the hissing sounds, traps for Polish speakers, and small tone and spelling games. A white page with thin rainbow accents. Also called pinyin chart, Chinese phonetics or tone drills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1c1b22;--mut:#6b6875;--card:#ffffff;--soft:#f8f7fa;--line:#eae8ee;--acc:#5b4bd6;--jade:#0a7d63;--t1:#1d63c4;--t2:#178a4f;--t3:#b06a00;--t4:#c42d24;--t5:#8a8693;--rb:linear-gradient(90deg,#ff6b6b,#ffb347,#ffd84d,#6ad58a,#5ab8ff,#8f7cff,#e97bd6);--zh:"PingFang SC","Noto Sans SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,var(--zh);overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+h1,h2{line-height:1.1;margin:0 0 14px;font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5vw,46px);font-family:Inter,var(--zh)}
+h2{font-size:clamp(24px,3.4vw,32px)}
+h2::after{content:"";display:block;width:36px;height:3px;border-radius:3px;background:var(--rb);margin-top:12px}
+.eq span,.word b,.tk b{font-family:var(--zh)}
+button,select{font:inherit;min-height:44px;border-radius:12px;cursor:pointer}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+header.top{background:#fff;position:relative}
+header.top::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--rb)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media(min-width:900px){.top .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}}
+.top p{margin:0 0 10px;max-width:44ch;color:var(--mut)}
+.top p.eyebrow{font-size:14px;margin-bottom:14px}
+.top p.lead{font-size:18px;color:var(--ink)}
+.key{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.key span{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
+.key b{font-weight:600}
+.player{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,30px);box-shadow:0 12px 32px rgba(28,27,34,.06)}
+.player::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--rb)}
+#sec{font-size:14px;font-weight:500;color:var(--mut);margin:0 0 6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.stage{min-height:clamp(220px,32vh,300px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;padding:8px 0}
+.hz{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:2px 6px}
+.tk{display:inline-flex;flex-direction:column;align-items:center}
+.tk small{font-size:clamp(13px,2.2vw,18px);line-height:1.3;font-family:Inter,sans-serif}
+.tk b{font-weight:500;font-size:clamp(36px,7.5vw,62px);line-height:1.2;color:var(--ink)}
+.hz.long .tk b{font-size:clamp(22px,4.2vw,34px)}.hz.long .tk small{font-size:13px}
+.t1{color:var(--t1)}.t2{color:var(--t2)}.t3{color:var(--t3)}.t4{color:var(--t4)}.t5{color:var(--t5)}
+#en{font-size:clamp(17px,2.4vw,21px);margin:6px 0 0;min-height:1.4em}
+#cue{margin:0;min-height:1.6em;font-weight:500;color:var(--jade);display:flex;align-items:center;gap:8px}
+#cue.on::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--jade);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){#cue.on::before{animation:none}}
+#opts{display:grid;gap:8px;width:100%;max-width:420px}
+.opt{background:#fff;color:var(--ink);border:1px solid var(--line);text-align:left;padding:10px 14px}
+.opt.ok{border-color:var(--jade);background:#eef8f4}
+.opt.no{border-color:var(--t4);background:#fdf1f0}
+.bar{height:4px;background:var(--soft);border-radius:4px;overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:0;background:var(--rb);transition:width .4s}
+.meta{display:flex;justify-content:space-between;gap:12px;color:var(--mut);font-size:13px;margin-top:6px;flex-wrap:wrap}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:10px;margin-top:16px}
+.ctl button{border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:500}
+.ctl .main{background:var(--ink);border-color:var(--ink);color:#fff;font-size:17px;font-weight:600}
+.speed{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:14px;font-size:15px;color:var(--mut)}
+.speed output{min-width:3.2em;text-align:right}
+input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+.row2{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.row2 button,.dl button,.vrow button,#reset{border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:500;padding:6px 16px}
+details.set{margin-top:14px;border-top:1px solid var(--line);padding-top:6px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mut);font-size:15px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+select{border:1px solid var(--line);background:#fff;color:var(--ink);padding:6px 10px;font-size:16px;width:100%}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
+.note{font-size:14px;color:var(--mut);margin:12px 0 0}
+nav.chips{display:flex;gap:8px;overflow-x:auto;position:sticky;top:0;z-index:2;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav.chips a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
+section:nth-of-type(even){background:var(--soft)}
+.sub2{color:var(--mut);margin:0 0 24px;max-width:60ch}
+.dl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 20px}
+.dl .go{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600;padding:8px 20px}
+.chk{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:15px;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--acc)}
+.lines{display:grid;gap:10px}
+.line{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-align:left;color:var(--ink);font:inherit}
+.line.cur{box-shadow:inset 4px 0 0 #8f7cff;background:#faf9ff}
+.line .hz{justify-content:flex-start}
+.line .tk b{font-size:clamp(26px,4.6vw,36px)}.line .tk small{font-size:13px}
+.line p{margin:2px 0 0;color:var(--mut)}
+.pl{width:40px;height:40px;border-radius:50%;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;min-height:40px;padding:0}
+.pl::after{content:"";border-left:12px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:10px}
+.word{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 10px;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit}
+.word .tk b{font-size:36px}.word .tk small{font-size:14px}
+.word span{color:var(--mut);font-size:14px;text-align:center}
+.word.wide{grid-column:1/-1}
+.word small.tag{font-size:13px;color:var(--mut);text-align:center;border-top:1px solid var(--line);padding-top:6px;margin-top:2px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.rule{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.rule h3{margin:0 0 14px;font-size:17px;font-weight:600}
+.eq{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+.eq span{border-radius:10px;padding:5px 12px;font-size:22px;background:var(--soft);border:1px solid var(--line)}
+.eq span.k{border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--rb) border-box}
+.eq em{font-style:normal;color:var(--mut);font-size:14px}
+.rule p{margin:0;color:var(--mut);font-size:15px}
+.rule button{margin-top:12px;background:#fff;border:1px solid var(--line);color:var(--ink);padding:6px 14px}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.q{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}
+.q .top2{display:flex;align-items:center;gap:12px;font-weight:500}
+#score{font-size:18px;font-weight:600;margin:18px 0 0}
+.path{display:grid;gap:8px}
+.unit{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.unit b{font-weight:500}
+.unit .tr{height:32px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;position:relative}
+.unit .tr i{position:absolute;inset:0 auto 0 0;background:#efedf4}
+.unit .tr span{position:relative;display:block;padding:5px 10px;font-size:14px;color:var(--ink)}
+.unit.now .tr i{background:var(--rb);opacity:.45}
+@media(max-width:600px){.unit{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(36px,6vw,54px);font-weight:600;line-height:1}
+.facts{display:flex;flex-wrap:wrap;gap:36px;margin:0 0 28px}
+.facts div{display:grid;gap:4px}
+.facts small{color:var(--mut);font-size:15px}
+footer{color:var(--mut);font-size:14px}
+.snds{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.snd{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 10px;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit;text-align:center}
+.snd .py{font-size:30px;font-weight:600;line-height:1.1;font-family:Inter,sans-serif}
+.snd .ex{display:flex;align-items:flex-end;gap:2px;margin-top:4px}
+.snd .ex .tk b{font-size:28px}.snd .ex .tk small{font-size:13px}
+.snd small.tag{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:6px;margin-top:2px}
+.badge{display:inline-block;font-size:12px;font-weight:500;border-radius:999px;padding:1px 9px;border:1px solid transparent}
+.badge.exact{color:#0a6e57;background:#eaf6f1;border-color:#cfe9df}
+.badge.close{color:#8a5600;background:#fcf4e4;border-color:#f1dfba}
+.badge.new{color:#b0262c;background:#fcf0f0;border-color:#f2d3d3}
+.badge.spell{color:#4a3cc0;background:#f2f0fd;border-color:#dcd7f7}
+.grp{margin:0 0 28px}
+.grp h3{font-size:17px;font-weight:600;margin:0 0 4px}
+.grp p.gs{margin:0 0 12px;color:var(--mut);font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 24px;font-size:14px;color:var(--mut);align-items:center}
+.tones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-bottom:32px}
+.tone{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:6px;justify-items:center;text-align:center;color:var(--ink);font:inherit}
+.tone svg{width:100%;max-width:150px;height:auto}
+.tone .tk b{font-size:40px}
+.tone strong{font-weight:600}
+.tone span{color:var(--mut);font-size:14px}
+.sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-bottom:32px}
+.set4{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:10px}
+.set4 .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.chip{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:6px 2px;color:var(--ink);font:inherit;display:grid;justify-items:center}
+.chip .tk b{font-size:28px}.chip .tk small{font-size:13px}
+.chip em{font-style:normal;font-size:12px;color:var(--mut)}
+.set4>button.all,.gbtn{background:#fff;border:1px solid var(--line);color:var(--ink);font-weight:500;padding:6px 14px}
+.pairs{display:grid;gap:10px;margin-bottom:32px}
+.prow{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:10px;align-items:center}
+.prow>b{font-weight:500;font-size:14px;color:var(--mut)}
+.prow>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,118px),1fr));gap:6px}
+@media(max-width:600px){.prow{grid-template-columns:minmax(0,1fr)}}
+.mapt{display:grid;gap:6px;max-width:760px}
+.mrow{display:grid;grid-template-columns:minmax(0,1.1fr) 28px minmax(0,.8fr) minmax(0,1.6fr) minmax(0,1fr);gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 12px;color:var(--ink);font:inherit;text-align:left}
+.mrow .po{font-size:19px;font-weight:600}
+.mrow .ar{color:var(--mut);text-align:center}
+.mrow .pi{font-size:19px;font-weight:600;color:var(--acc)}
+.mrow .nt{font-size:13px;color:var(--mut)}
+.mrow .tk b{font-size:24px}.mrow .tk small{font-size:12px}
+.mrow .ex{display:flex;justify-content:flex-end;align-items:flex-end}
+.mhead{display:grid;grid-template-columns:minmax(0,1.1fr) 28px minmax(0,.8fr) minmax(0,1.6fr) minmax(0,1fr);gap:10px;padding:0 13px;font-size:13px;color:var(--mut)}
+@media(max-width:560px){.mrow,.mhead{grid-template-columns:minmax(0,1fr) 20px minmax(0,.8fr) minmax(0,1fr)}.mhead .nt{display:none}.mrow .nt{grid-column:1/-1;order:1;font-size:12px}.mrow .nt:empty{display:none}}
+.mouths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:0 0 32px}
+.mouth{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:6px;color:var(--ink);font:inherit;text-align:left}
+.mouth svg{width:100%;height:auto}
+.mouth strong{display:block;margin:0;font-size:17px;font-weight:600}
+.mouth .md{display:block;margin:0;font-size:14px;color:var(--mut)}
+.mouth .trio{display:flex;gap:10px;flex-wrap:wrap;font-size:15px}
+.mouth .trio b{font-weight:600;color:var(--acc)}
+.traps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.trap{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px;align-content:start}
+.trap h3{margin:0;font-size:17px;font-weight:600}
+.trap p{margin:0;color:var(--mut);font-size:15px}
+.trap .row{display:flex;flex-wrap:wrap;gap:6px}
+.trap .chip{padding:6px 10px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.game{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:10px;align-content:start}
+.game h3{margin:0;font-size:17px;font-weight:600}
+.game p{margin:0;color:var(--mut);font-size:15px}
+.game .go{background:var(--ink);border:1px solid var(--ink);color:#fff;font-weight:600;padding:8px 18px;justify-self:start}
+.tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.game input{font:inherit;font-size:18px;min-height:44px;border:1px solid var(--line);border-radius:12px;padding:6px 12px;width:100%}
+.out{display:grid;gap:6px;font-size:15px}
+.out div{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.out b{font-weight:600;min-width:2.6em}
+.gq{font-size:18px;font-weight:500;margin:0;color:var(--ink)}
+.snd .plh{font-size:15px;color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+h3.h3{font-size:19px;font-weight:600;margin:8px 0 4px}
+/*NAV*/
+.lnav{position:relative;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:6px max(5vw,16px)}
+.lnav .in{position:relative;max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:8px;min-height:44px}
+.lnav .brand{font-weight:600;font-size:15px;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lnav a.pn{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-size:18px}
+.lnav a.pn:hover,.lnav summary:hover{border-color:var(--acc)}
+.lnav a.pn[aria-disabled]{opacity:.3;pointer-events:none}
+.lnav details{position:static}
+.lnav summary{list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-size:15px;font-weight:500;white-space:nowrap}
+.lnav summary::-webkit-details-marker{display:none}
+.lnav summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px)}
+.lnav details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.lnav .menu{position:absolute;right:0;top:calc(100% + 8px);width:min(360px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(28,27,34,.14);padding:8px}
+.lnav .menu::before{content:"";display:block;height:3px;border-radius:3px;background:var(--rb);margin:0 6px 6px}
+.lnav .menu h3{font-size:13px;font-weight:600;color:var(--mut);margin:12px 10px 4px}
+.lnav .menu a{display:grid;grid-template-columns:2.2em minmax(0,1fr);align-items:center;min-height:42px;padding:4px 10px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:15px}
+.lnav .menu a:hover{background:var(--soft)}
+.lnav .menu a b{font-weight:600;color:var(--mut);font-variant-numeric:tabular-nums}
+.lnav .menu a[aria-current]{background:var(--soft);font-weight:600}
+.lnav .menu a[aria-current] b{color:var(--acc)}
+.pnx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;max-width:1120px;margin:0 auto}
+.pnx a{display:block;border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--ink);text-decoration:none}
+.pnx a:hover{border-color:var(--acc)}
+.pnx a span{display:block;font-size:13px;color:var(--mut)}
+.pnx a strong{font-weight:600;font-size:17px}
+.pnx a.nx{text-align:right}
+@media(prefers-reduced-motion:no-preference){.lnav .menu{animation:nm .15s ease-out}@keyframes nm{from{opacity:0;transform:translateY(-4px)}}}
+/*/NAV*/
+</style>
+</head>
+<body><a href="/" style="display:inline-block;margin:12px 16px 0;font:13px/1.4 Inter,system-ui,sans-serif;color:#6b5a55;text-decoration:none">&larr; justinalydia.com</a>
+<!--NAV--><nav class="lnav" aria-label="Lessons"><div class="in"><span class="brand">Daily Mandarin</span><a class="pn" aria-disabled="true" aria-label="Previous lesson">&larr;</a><details><summary>All lessons</summary><div class="menu"><h3>Start here</h3><a href="index.html" aria-current="page"><b>0</b><span>Sounds and pinyin</span></a><h3>Week 1: Me</h3><a href="lesson-1.html"><b>1</b><span>Hello, I&#x27;m JJ</span></a><a href="lesson-2.html"><b>2</b><span>The languages I speak</span></a><a href="lesson-3.html"><b>3</b><span>Where I live</span></a><a href="lesson-4.html"><b>4</b><span>Numbers and my age</span></a><a href="lesson-5.html"><b>5</b><span>My day</span></a><a href="lesson-6.html"><b>6</b><span>My work</span></a><a href="lesson-7.html"><b>7</b><span>Review: all about me</span></a><h3>Week 2: Food and cafés</h3><a href="lesson-8.html"><b>8</b><span>At the café</span></a><a href="lesson-9.html"><b>9</b><span>What I eat</span></a><a href="lesson-10.html"><b>10</b><span>Cooking at home</span></a><a href="lesson-11.html"><b>11</b><span>Out with friends</span></a><a href="lesson-12.html"><b>12</b><span>How it tastes</span></a><a href="lesson-13.html"><b>13</b><span>At the market</span></a><a href="lesson-14.html"><b>14</b><span>Review: food and cafés</span></a><h3>Week 3: Days and dates</h3><a href="lesson-15.html"><b>15</b><span>Days of the week</span></a><a href="lesson-16.html"><b>16</b><span>Dates and birthdays</span></a><a href="lesson-17.html"><b>17</b><span>What I did yesterday</span></a><a href="lesson-18.html"><b>18</b><span>My working day</span></a><a href="lesson-19.html"><b>19</b><span>When I have time</span></a><a href="lesson-20.html"><b>20</b><span>Review: days and dates</span></a></div></details><a class="pn" href="lesson-1.html" aria-label="Next lesson: Lesson 1: Hello, I&#x27;m JJ" title="Lesson 1: Hello, I&#x27;m JJ">&rarr;</a></div></nav><!--/NAV-->
+<header class="top band">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">Daily Mandarin, lesson 0, before lesson 1: Sounds and pinyin</p>
+   <h1>Sounds</h1>
+   <p class="lead">Every sound in Mandarin, matched to Polish sounds you already know.</p>
+   <p>Each syllable has three parts: a consonant at the start, a vowel ending, and a tone. Press start, listen, and repeat in every pause. About 15 minutes.</p>
+   <div class="key" aria-label="Tone colors"><span class="t1"><b>ā</b> 1 high</span><span class="t2"><b>á</b> 2 rising</span><span class="t3"><b>ǎ</b> 3 dip</span><span class="t4"><b>à</b> 4 falling</span><span class="t5"><b>a</b> neutral</span></div>
+  </div>
+  <div class="player" id="player">
+   <p id="sec"><span id="secname">Ready when you are</span><span id="partno"></span></p>
+   <div class="stage" aria-live="polite">
+    <div id="hz" class="hz"></div>
+    <p id="en">4 tones, every consonant and vowel ending, and the Polish sounds that match</p>
+    <p id="cue"></p>
+    <div id="opts"></div>
+   </div>
+   <div class="bar"><i id="fill"></i></div>
+   <div class="meta"><span id="clock">0:00</span><span id="steps">about 15 min</span></div>
+   <div class="ctl">
+    <button id="back" type="button">Back</button>
+    <button id="play" class="main" type="button">Start lesson</button>
+    <button id="next" type="button">Skip</button>
+   </div>
+   <div class="speed"><label for="rate">Speed</label><input type="range" id="rate" min="0.5" max="1.2" step="0.05" value="0.8"><output id="ratev">0.8×</output></div>
+   <div class="row2"><button id="dlg2" type="button">Play all sounds, Mandarin only</button></div>
+   <details class="set">
+    <summary>Voice and speed</summary>
+    <div class="grid2">
+     <div class="vrow"><label for="zv">Chinese voice<select id="zv"></select></label><button id="zt" type="button">Test</button></div>
+     <div class="vrow"><label for="ev">English voice<select id="ev"></select></label><button id="et" type="button">Test</button></div>
+     <div class="vrow"><label for="pv">Polish voice<select id="pv"></select></label><button id="pt" type="button">Test</button></div>
+     <label for="enmode">English in the lesson<select id="enmode"><option value="on">Spoken</option><option value="off">On screen only</option></select></label>
+     <label for="gap">Pause to repeat<select id="gap"><option value="1.1">Short</option><option value="1.6" selected>Medium</option><option value="2.3">Long</option></select></label>
+     <label for="pitch">Voice depth<select id="pitch"><option value="1" selected>Natural</option><option value="0.9">A little lower</option></select></label>
+    </div>
+    <p class="note">The voices come from your phone or computer. The best ones are listed first. On an iPhone you can download better voices in Settings, Accessibility, Spoken Content, Voices: under English, a male voice marked Enhanced or Premium, and under Chinese, a male voice. Then pick them here.</p>
+    <button id="reset" type="button" style="margin-top:12px">Start over from the beginning</button>
+   </details>
+  </div>
+ </div>
+</header>
+
+<nav class="chips scroll" aria-label="Sections">
+ <a href="#tones">Tones</a><a href="#polish">From Polish</a><a href="#series">Hissing sounds</a><a href="#initials">Consonants</a><a href="#finals">Vowel endings</a><a href="#traps">Traps</a><a href="#practice">Practice</a>
+</nav>
+
+<section id="tones" class="band"><div class="wrap">
+ <h2>Four tones and a neutral one</h2>
+ <p class="sub2">The tone is part of the word. 妈 mā is mother, 马 mǎ is horse. The lines show how the pitch moves, from low at the bottom to high at the top. Tap to hear.</p>
+ <div class="tones" id="tonecards"></div>
+ <h3 class="h3">Same syllable, four tones</h3>
+ <p class="sub2">Tap each one, or play all four.</p>
+ <div class="sets" id="sets"></div>
+ <h3 class="h3">Tones in real words</h3>
+ <p class="sub2">Every pair of tones in a two-syllable word. Tap to hear.</p>
+ <div class="pairs" id="pairs"></div>
+ <div class="rules">
+  <div class="rule"><h3>Two 3rd tones in a row</h3><div class="eq"><span>你</span><em>+</em><span>好</span><em>=</em><span class="k">ní hǎo</span></div><p>The first one rises like a 2nd tone. Say ní hǎo. Pinyin still writes nǐ hǎo.</p><button type="button" data-say="你好">Hear it</button></div>
+  <div class="rule"><h3>不 before a 4th tone</h3><div class="eq"><span>不</span><em>+</em><span>是</span><em>=</em><span class="k">bú shì</span></div><p>不 is bù, but before a 4th tone it becomes bú. These lessons write it as you say it.</p><button type="button" data-say="不是">Hear it</button></div>
+  <div class="rule"><h3>一 changes its tone</h3><div class="eq"><span>一个</span><em>=</em><span class="k">yí gè</span><em>and</em><span>一起</span><em>=</em><span class="k">yì qǐ</span></div><p>一 is yī alone and when counting. Before a 4th tone it becomes yí. Before the other tones it becomes yì.</p><button type="button" data-pair="一,一个,一起">Hear all three</button></div>
+  <div class="rule"><h3>3rd tone before another tone</h3><div class="eq"><span>老</span><em>+</em><span>师</span><em>=</em><span class="k">lǎo shī</span></div><p>The 3rd tone just stays low. It only comes back up at the end of a phrase.</p><button type="button" data-say="老师">Hear it</button></div>
+  <div class="rule"><h3>Only the tone differs</h3><div class="eq"><span>买 mǎi</span><em>to buy</em><span>卖 mài</span><em>to sell</em></div><p>To buy, to sell: only the tone differs.</p><button type="button" data-pair="买,卖">Hear both</button></div>
+ </div>
+</div></section>
+
+<section id="polish" class="band"><div class="wrap">
+ <h2>From Polish to pinyin</h2>
+ <p class="sub2">Polish already has most Mandarin consonants. Pinyin just spells them differently. Read the left column, say it the Polish way, and you're close. Tap a row to hear it.</p>
+ <div class="legend" id="legend"></div>
+ <div class="mhead"><span>Polish</span><span></span><span>Pinyin</span><span class="nt">Note</span><span style="text-align:right">Example</span></div>
+ <div class="mapt" id="map"></div>
+</div></section>
+
+<section id="series" class="band"><div class="wrap">
+ <h2>Three hissing sounds, like Polish</h2>
+ <p class="sub2">Polish s, sz and ś match pinyin s, sh and x. The same three tongue positions give you all nine consonants below. In each group, z and c (zh and ch, j and q) differ only by a puff of air.</p>
+ <div class="mouths" id="mouths"></div>
+ <div class="rules">
+  <div class="rule"><h3>The hand test for the puff</h3><div class="eq"><span>爸 bà</span><em>and</em><span class="k">怕 pà</span></div><p>Hold your hand in front of your mouth. On b you feel almost nothing. On p you feel a puff of air. Same with d and t, g and k, j and q, zh and ch, z and c.</p><button type="button" data-pair="爸,怕">Hear both</button></div>
+ </div>
+</div></section>
+
+<section id="initials" class="band"><div class="wrap">
+ <h2>All the consonants</h2>
+ <p class="sub2">The sound at the start of a syllable. Each card shows the pinyin letter, the Polish sound it matches and a word to hear.</p>
+ <div id="inigroups"></div>
+</div></section>
+
+<section id="finals" class="band"><div class="wrap">
+ <h2>All the vowel endings</h2>
+ <p class="sub2">The rest of the syllable after the consonant. Most of them read like Polish.</p>
+ <div id="fingroups"></div>
+</div></section>
+
+<section id="traps" class="band"><div class="wrap">
+ <h2>Traps for a Polish speaker</h2>
+ <p class="sub2">Three sounds Polish doesn't have, and spellings that don't sound the way a Polish reader expects.</p>
+ <div class="traps" id="trapcards"></div>
+</div></section>
+
+<section id="practice" class="band"><div class="wrap">
+ <h2>Practice</h2>
+ <p class="sub2">Three short games. Play them again on any day a sound feels unclear.</p>
+ <div class="games">
+  <div class="game"><h3>Which tone?</h3><p>Hear a syllable, tap its tone.</p><button type="button" class="go" id="tgo">Play a sound</button><div class="tg" id="tgopts"></div><p id="tgres" aria-live="polite"></p></div>
+  <div class="game"><h3>Polish to pinyin</h3><p class="gq" id="pqq"></p><div class="tg" id="pqopts"></div><p id="pqres" aria-live="polite"></p><button type="button" class="gbtn" id="pqnext">Next</button></div>
+  <div class="game"><h3>Read any syllable</h3><p>Type pinyin, like xie, zhong or lü3 (the number is the tone). You'll see each part explained with Polish sounds.</p><label for="syl" class="sr">Pinyin syllable</label><input id="syl" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="xie"><div class="out" id="sylout" aria-live="polite"></div></div>
+ </div>
+</div></section>
+<!--NAVB--><section class="band" aria-label="More lessons"><div class="pnx"><a class="nx" href="lesson-1.html"><span>Next &rarr;</span><strong>Lesson 1: Hello, I&#x27;m JJ</strong></a></div></section><!--/NAVB-->
+<footer class="band"><div class="wrap">Lesson 0. The Polish matches are close guides, not perfect copies: listen to the audio and copy it. Your place in the lesson stays on this device only.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const tone=s=>{const m=['āēīōūǖ','áéíóúǘ','ǎěǐǒǔǚ','àèìòùǜ'];for(let i=0;i<4;i++)if([...s].some(c=>m[i].includes(c)))return i+1;return 5};
+const ruby=tk=>tk.map(([h,p])=>{
+ if(!p)return `<span class="tk"><small>&nbsp;</small><b>${h}</b></span>`;
+ const s=p.split(' '),c=[...h];
+ if(s.length===c.length)return c.map((ch,i)=>`<span class="tk t${tone(s[i])}"><small>${s[i]}</small><b>${ch}</b></span>`).join('');
+ return `<span class="tk t5"><small>${p}</small><b>${h}</b></span>`}).join('');
+const G={exact:'exact',close:'close',new:'new sound',spell:'spelling trap'};
+const badge=g=>`<span class="badge ${g}">${G[g]}</span>`;
+
+const TN=[
+ {o:'first',h:'妈',p:'mā',e:'mother',n:'1st tone',d:'high and flat',sp:'high and flat',pts:[[8,5],[92,5]]},
+ {o:'second',h:'麻',p:'má',e:'numb',n:'2nd tone',d:'rising, like a surprised question',sp:'rising, like a surprised question',pts:[[8,3],[92,5]]},
+ {o:'third',h:'马',p:'mǎ',e:'horse',n:'3rd tone',d:'low; alone it dips and comes back up, inside words it stays low',sp:'low. On its own it dips and comes back up. Inside words it just stays low',pts:[[8,2],[45,1],[92,4]]},
+ {o:'fourth',h:'骂',p:'mà',e:'to scold',n:'4th tone',d:'falls fast, like a firm command',sp:'falls fast, like a firm command',pts:[[8,5],[92,1]]},
+ {o:'neutral',h:'妈妈',p:'mā ma',e:'mom',n:'neutral tone',d:'short and light, after another syllable',sp:'short and light, after another syllable',pts:[[50,2]]}];
+const SETS=[[['八','bā','eight'],['拔','bá','to pull'],['把','bǎ','to hold'],['爸','bà','dad']],
+ [['汤','tāng','soup'],['糖','táng','sugar'],['躺','tǎng','to lie down'],['烫','tàng','hot to touch']],
+ [['衣','yī','clothes'],['姨','yí','aunt'],['椅','yǐ','chair'],['意','yì','meaning']]];
+const PAIRS=[['Starts with a 1st tone',[['飞机','fēi jī','airplane'],['中国','Zhōng guó','China'],['铅笔','qiān bǐ','pencil'],['音乐','yīn yuè','music'],['他们','tā men','they']]],
+ ['Starts with a 2nd tone',[['明天','míng tiān','tomorrow'],['学习','xué xí','to study'],['苹果','píng guǒ','apple'],['学校','xué xiào','school'],['朋友','péng you','friend']]],
+ ['Starts with a 3rd tone',[['老师','lǎo shī','teacher'],['美国','Měi guó','the US'],['你好','nǐ hǎo','hello'],['考试','kǎo shì','exam'],['我们','wǒ men','we']]],
+ ['Starts with a 4th tone',[['面包','miàn bāo','bread'],['问题','wèn tí','question'],['汉语','Hàn yǔ','Chinese'],['再见','zài jiàn','goodbye'],['谢谢','xiè xie','thank you']]]];
+/* [pinyin, Polish, grade, example, example pinyin, note]; group: [title, screen line, spoken line, items] */
+const INI=[
+ ['Lips','Like Polish, but b sounds like Polish p.','Sounds made with the lips.',[['b','p','exact','爸','bà','Polish p with no puff of air.'],['p','p + puff','close','怕','pà','Like English p in pie.'],['m','m','exact','妈','mā'],['f','f','exact','法','fǎ']]],
+ ['Tip of the tongue','Like Polish, but d sounds like Polish t.','Sounds made with the tip of the tongue.',[['d','t','exact','大','dà','Polish t with no puff of air.'],['t','t + puff','close','他','tā','Like English t in tie.'],['n','n','exact','拿','ná'],['l','l','exact','拉','lā']]],
+ ['Back of the tongue','Like Polish, but g sounds like Polish k.','Sounds made with the back of the tongue.',[['g','k','exact','古','gǔ','Polish k with no puff of air.'],['k','k + puff','close','苦','kǔ','Like English k in kite.'],['h','ch, h','exact','湖','hú','As in Polish chleb.']]],
+ ['Soft, middle of the tongue up','The same as Polish ć and ś.','The soft sounds. Polish has exactly these. The match is on the screen.',[['j','ć','exact','鸡','jī'],['q','ć + puff','close','七','qī','Polish ć with a puff of air.'],['x','ś','exact','西','xī']]],
+ ['Hard, tongue tip up','Close to Polish cz, sz and ż.','The hard sounds, with the tongue tip up. Close to Polish. The match is on the screen.',[['zh','cz','close','找','zhǎo'],['ch','cz + puff','close','茶','chá','Like English ch in church.'],['sh','sz','close','沙','shā'],['r','ż, softer','close','人','rén','Polish ż with less hiss, halfway to English r. Never rolled.']]],
+ ['Tongue tip behind the teeth','The same as Polish c and s.','Sounds with the tongue tip behind the teeth. You know them from Polish.',[['z','c','exact','杂','zá','Not Polish z: no buzz.'],['c','c + puff','close','擦','cā','Not Polish c: this one has a puff.'],['s','s','exact','三','sān']]],
+ ['y and w at the start','Spelling for i, u and ü at the start of a syllable.','Two letters that only start a syllable.',[['y','j','exact','牙','yá'],['w','ł','exact','我','wǒ']]]];
+const FIN=[
+ ['Simple vowels','The basic vowels. Three of them are new to Polish.','The basic vowels.',[['a','a','exact','八','bā'],['o','ło','close','波','bō','Only after b, p, m, f. 波 bō sounds like Polish pło.'],['e','none','new','饿','è','See traps.'],['i','i','exact','一','yī'],['u','u','exact','五','wǔ','After j, q, x, y, u is ü: 去 qù.'],['ü','none','new','鱼','yú','Written u after j, q, x, y.'],['-i','y','close','字','zì','Only after z, c, s, zh, ch, sh, r: like the y in cy, sy, czy, szy.'],['er','none','new','二','èr','See traps.']]],
+ ['Two vowels','Read them as Polish.','Two vowels together.',[['ai','aj','exact','爱','ài'],['ei','ej','exact','黑','hēi'],['ao','ał','close','好','hǎo'],['ou','oł','close','狗','gǒu']]],
+ ['With n and ng','n as in Polish ten; ng as the n in Polish bank, with no g.','Endings with a sound through the nose, like the end of Polish ten and bank.',[['an','an','exact','安','ān'],['en','en, weak e','close','很','hěn','The e is weak, between Polish e and y.'],['ang','ang','close','忙','máng','ng as in Polish bank, no g sound.'],['eng','eng, weak e','close','冷','lěng','Weak e, and no g at the end.'],['ong','ung','close','东','dōng','No g or k at the end.']]],
+ ['Starting with i','Read i as Polish j.','Endings that start with the sound at the start of yes.',[['ia','ja','exact','家','jiā'],['ie','je','exact','谢','xiè'],['iao','jał','close','小','xiǎo'],['iu','joł','spell','六','liù'],['ian','jen','spell','天','tiān','Written a, said e.'],['in','in','exact','新','xīn'],['iang','jang','close','想','xiǎng'],['ing','ing','close','听','tīng'],['iong','jung','close','熊','xióng']]],
+ ['Starting with u','Read u as Polish ł.','Endings that start with the sound at the start of water.',[['ua','ła','exact','花','huā'],['uo','ło','exact','多','duō'],['uai','łaj','exact','快','kuài'],['ui','łej','spell','对','duì'],['uan','łan','exact','关','guān','After j, q, x, y this is üan: 远 yuǎn.'],['un','łen','spell','春','chūn'],['uang','łang','close','黄','huáng'],['ueng','łeng','close','翁','wēng','Only as weng.']]],
+ ['Starting with ü','A new sound. Written u after j, q, x, y.','Endings that start with the new rounded vowel, the one in the word for fish.',[['üe','new ü + Polish e','new','学','xué'],['üan','new ü + Polish en','new','远','yuǎn'],['ün','new ü + Polish n','new','云','yún']]]];
+const MAP=[['p','b','no puff','爸','bà'],['p + puff','p','','怕','pà'],['t','d','no puff','大','dà'],['t + puff','t','','他','tā'],['k','g','no puff','古','gǔ'],['k + puff','k','','苦','kǔ'],
+ ['ć, ci','j','','鸡','jī'],['ć + puff','q','','七','qī'],['ś, si','x','','西','xī'],['cz','zh','','找','zhǎo'],['cz + puff','ch','','茶','chá'],['sz','sh','','沙','shā'],['ż, rz','r','softer, never rolled','人','rén'],
+ ['c','z','','杂','zá'],['c + puff','c','','擦','cā'],['s','s','','三','sān'],['ch, h','h','','湖','hú'],['j','y','at the start','牙','yá'],['ł','w','at the start','我','wǒ'],
+ ['y','i','only after z, c, s, zh, ch, sh, r','是','shì'],['aj','ai','','爱','ài'],['ej','ei','','黑','hēi'],['ał','ao','','好','hǎo'],['oł','ou','','狗','gǒu'],['ja','ia','','家','jiā'],['je','ie','','谢','xiè'],['ło','uo','also o after b, p, m, f','多','duō'],['ung','ong','no g at the end','东','dōng'],
+ ['jen','ian','written a, said e','天','tiān'],['łej','ui','','对','duì'],['joł','iu','','六','liù'],['łen','un','','春','chūn']];
+/* [key, grade, title, text, examples, spoken line or '', Polish anchors for the voice] */
+const TRAPS=[
+ ['e','new','e is not Polish e','No Polish match. Say Polish o, then stop rounding the lips and keep the tongue back. It often starts near Polish y and opens up.',[['饿','è'],['喝','hē'],['可','kě']],'This vowel has no Polish match. Say a Polish o, keep your tongue there, and stop rounding your lips.'],
+ ['ü','new','ü: i with rounded lips','Tongue as for i, lips round as for u. After j, q, x, y it is written u but still sounds ü.',[['鱼','yú'],['去','qù'],['女','nǚ']],'This one is new too. Say the vowel in the English word bee. Keep your tongue still and round your lips as if to whistle.'],
+ ['er','new','er: tongue curled back','Say a short Polish y and curl the tongue tip back, like an American r. In 二 èr the mouth opens more, nearer a. Not rolled.',[['二','èr'],['儿子','ér zi']],'The last new one. Say a short relaxed vowel and curl your tongue tip back, like an American r. Not rolled.'],
+ ['-i','close','i after z, c, s, zh, ch, sh, r','This is not i. Keep the tongue where the consonant was and add voice, like Polish y: 字 sounds like cy, 四 like sy, 是 like szy, 知 like czy, 日 like ży.',[['字','zì'],['四','sì'],['是','shì'],['知','zhī'],['日','rì']],'',[['cy','字'],['sy','四'],['szy','是']]],
+ ['si','spell','si, ci, zi are not Polish si, ci, zi','Polish eyes read them as śi, ći, źi. Wrong: 四 sì sounds like sy, 次 cì like cy with a puff, 字 zì like cy. Polish si and ci are pinyin xi and ji.',[['四','sì'],['西','xī'],['次','cì'],['七','qī']],'',[['sy','四'],['si','西']]],
+ ['j ch z','spell','Letters that fool Polish eyes','j = ć, not j. y = j. w = ł, not w. z = c, not z. zh = cz, not ż. ch = cz + puff, not ch. h = ch. q = ć + puff. x = ś. r = ż, softer.',[['鸡','jī'],['茶','chá'],['杂','zá'],['我','wǒ'],['湖','hú']]],
+ ['b d g','spell','b, d, g are Polish p, t, k','They never buzz like Polish b, d, g. 爸 bà sounds like pa, 大 dà like ta, 高 gāo like kał.',[['爸','bà'],['大','dà'],['高','gāo']],'',[['pa','爸'],['ta','大'],['kał','高']]],
+ ['ian','spell','ian sounds like jen','The a turns into e: 天 tiān sounds like tjen with a puff on the t, 见 jiàn like cien.',[['天','tiān'],['见','jiàn'],['面','miàn']],'',[['cien','见']]],
+ ['ui','spell','ui sounds like łej','对 duì sounds like tłej, 贵 guì like kłej.',[['对','duì'],['贵','guì']],'',[['tłej','对']]],
+ ['iu','spell','iu sounds like joł','六 liù sounds like lioł, 九 jiǔ like cioł.',[['六','liù'],['九','jiǔ']],'',[['cioł','九']]],
+ ['un','spell','un sounds like łen','春 chūn sounds like człen with a puff. After j, q, x, y it is ün: 云 yún.',[['春','chūn'],['困','kùn'],['云','yún']]],
+ ['h','spell','h is Polish ch','好 hǎo sounds like chał.',[['好','hǎo'],['湖','hú']],'',[['chał','好']]]];
+const PUFF=[['八','bā','趴','pā'],['低','dī','踢','tī'],['哥','gē','科','kē'],['鸡','jī','七','qī'],['知','zhī','吃','chī'],['字','zì','次','cì']];
+const MOUTH=[
+ {t:'Like Polish s',trio:[['z','c'],['c','c + puff'],['s','s']],d:'Tongue tip just behind the upper teeth, as for Polish s. It touches for z and c, and almost touches for s.',ex:'三',tongue:'M150,82 Q96,60 33,38'},
+ {t:'Like Polish sz',trio:[['zh','cz'],['ch','cz + puff'],['sh','sz']],d:'Tongue tip raised just behind the ridge above the upper teeth, as for Polish sz. Don\'t curl it far back.',ex:'沙',tongue:'M150,84 Q98,78 64,50 Q56,40 48,34'},
+ {t:'Like Polish ś',trio:[['j','ć'],['q','ć + puff'],['x','ś']],d:'Tongue tip down behind the lower teeth. The front of the tongue arches up close to the roof, as for Polish ś.',ex:'西',tongue:'M150,84 Q128,36 84,29 Q50,25 40,44 Q34,55 31,64'}];
+
+/* settings, voices, speech (shared with every lesson) */
+/* settings */
+const S={rate:'0.8',gap:'1.6',pitch:'1',zv:'',ev:'',pv:'',enmode:'on'};
+try{Object.assign(S,JSON.parse(localStorage.getItem('mand-set2')||'{}'))}catch(e){}
+const saveS=()=>{try{localStorage.setItem('mand-set2',JSON.stringify(S))}catch(e){}};
+const rv=()=>{$('ratev').textContent=(+S.rate).toFixed(2).replace(/0$/,'')+'×'};
+['rate','gap','pitch','enmode'].forEach(k=>{$(k).value=S[k];$(k).oninput=$(k).onchange=()=>{S[k]=$(k).value;saveS();if(k==='rate')rv()}});rv();
+const syn=window.speechSynthesis;
+let VS=[],HASPL=false;
+const BAD=/albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|novelty/i;
+const vscore=(v,male)=>(BAD.test(v.name)?-20:0)+(/enhanced|premium|natural|neural|online/i.test(v.name)?6:0)+(male.test(v.name)?4:0)+(/google/i.test(v.name)?2:0)+(/en-(US|GB)/i.test(v.lang)?1:0);
+function voices(){
+ if(!syn)return;
+ VS=syn.getVoices();
+ const zh=VS.filter(v=>/^zh[-_](CN|Hans)|^cmn/i.test(v.lang)),zh2=zh.length?zh:VS.filter(v=>/^zh/i.test(v.lang)&&!/HK|yue/i.test(v.lang));
+ const en=VS.filter(v=>/^en/i.test(v.lang));
+ const fill=(sel,list,key,want)=>{
+  if(!list.length){sel.innerHTML='<option value="">Default</option>';return}
+  list=[...list].sort((a,b)=>vscore(b,want)-vscore(a,want));
+  const def=list.find(v=>v.name===S[key])||list[0];
+  sel.innerHTML=list.map(v=>`<option${v===def?' selected':''}>${v.name.replace(/[<&]/g,'')}</option>`).join('');
+  S[key]=def.name;
+ };
+ fill($('zv'),zh2,'zv',/li-?mu|yunxi|yunjian|yunyang|kangkang|male|男/i);
+ const pl=VS.filter(v=>/^pl/i.test(v.lang));HASPL=pl.length>0;
+ fill($('pv'),pl,'pv',/krzysztof|marek|male/i);
+ fill($('ev'),en,'ev',/daniel|arthur|aaron|evan|nathan|tom\b|oliver|gordon|lee\b|rishi|alex\b|guy|andrew|brian|christopher|davis|eric|ryan|roger|steffan|uk english male|male/i);
+}
+if(syn){voices();syn.onvoiceschanged=voices}
+$('zv').onchange=()=>{S.zv=$('zv').value;saveS()};
+$('ev').onchange=()=>{S.ev=$('ev').value;saveS()};
+$('pv').onchange=()=>{S.pv=$('pv').value;saveS()};
+$('pt').onclick=()=>{stopAll();if(HASPL)say('Dzień dobry. Tak brzmi polski głos.','pl',.95);else $('en').textContent='This device has no Polish voice. The Polish sounds will show on screen instead.'};
+$('zt').onclick=()=>{stopAll();say('你好！我叫JJ。很高兴认识你！','zh',+S.rate)};
+$('et').onclick=()=>{stopAll();say('Hello. This is how the English voice sounds.','en',.95)};
+
+const keep=[];
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function say(text,lang,rate){return new Promise(res=>{
+ if(!syn){setTimeout(()=>res(1),700);return}
+ const u=new SpeechSynthesisUtterance(text);
+ u.lang=lang==='zh'?'zh-CN':lang==='pl'?'pl-PL':'en-US';
+ const v=VS.find(x=>x.name===(lang==='zh'?S.zv:lang==='pl'?S.pv:S.ev));if(v)u.voice=v;
+ u.rate=Math.max(.4,Math.min(1.4,rate));u.pitch=+S.pitch;
+ const t0=performance.now(),est=(lang==='zh'?text.length*.42:text.split(' ').length*.42)/u.rate+2;
+ let done=false;const fin=()=>{if(done)return;done=true;clearTimeout(to);res(Math.max(.6,(performance.now()-t0)/1000))};
+ const to=setTimeout(fin,est*2000);u.onend=fin;u.onerror=fin;
+ keep.push(u);if(keep.length>30)keep.shift();
+ syn.speak(u);
+})}
+
+
+const hear=t=>{if(!syn)return;stopAll();say(t,'zh',+S.rate)};
+const hearSeq=async arr=>{if(!syn)return;stopAll();const my=++run;for(const t of arr){if(my!==run)return;await say(t,'zh',+S.rate*.85);await sleep(450)}};
+
+/* guided session */
+const ALLI=INI.flatMap(g=>g[3]),ALLF=FIN.flatMap(g=>g[3]);
+const plab=x=>x[1]==='none'?'no Polish match':x[2]==='new'?x[1]:'Polish '+x[1];
+const Q=[];
+const steps=[];
+const P=(s,tk,en,cue,d)=>steps.push({s,tk,en,cue,d});
+P('Welcome',TN.slice(0,4).map(t=>[t.h,t.p]),'Lesson 0: the sounds of Mandarin','',[['en',"Welcome to lesson zero. Today you'll hear every sound in Mandarin. Many of them you already know from Polish. The screen shows the matching Polish sound. Listen, then repeat out loud in every pause."]]);
+P('Tones',null,'Four tones and a neutral one','',[['en','First, the tones. The tone is part of the word: the same syllable with another tone is another word.']]);
+TN.forEach(t=>P('Tones',[[t.h,t.p]],t.n+': '+t.d,'',[['en','The '+t.o+' tone: '+t.sp+'.'],['zh',t.h,.7],['gap',1.6],['zh',t.h],['gap',1.4]]));
+SETS.slice(0,2).forEach((s,n)=>P('Tones',s.map(x=>[x[0],x[1]]),'Same syllable, four tones: '+s.map(x=>x[2]).join(', '),'',[['en',n?'Again, four tones.':'Now one syllable in all four tones. Repeat each one.'],...s.flatMap(x=>[['zh',x[0],.75],['gap',1.8]])]));
+P('Tones',[['买','mǎi'],['卖','mài']],'To buy, to sell: only the tone differs','',[['en','A pair where the tone changes the meaning. To buy, and to sell.'],['zh','买',.7],['wait',.8],['zh','卖',.7],['gap',2.2]]);
+P('Tone pairs',null,'Tones in two-syllable words','',[['en','Now tones in real words: every pair of tones. Repeat each word.']]);
+PAIRS.forEach(r=>r[1].forEach(w=>P('Tone pairs',[[w[0],w[1]]],w[2],'',[['zh',w[0],.8],['gap',1.5]])));
+P('Tone pairs',[['你好','nǐ hǎo']],'Two 3rd tones: the first one rises. Say ní hǎo.','',[['en','A rule to know. When two third tones meet, the first one rises, like a second tone.'],['zh','你好',.7],['gap',1.4],['zh','你好'],['gap',1.2]]);
+P('Tone pairs',[['老师','lǎo shī']],'3rd tone before another tone: it stays low','',[['en','Before any other tone, the third tone just stays low. It only comes back up at the end of a phrase.'],['zh','老师',.7],['gap',1.4]]);
+P('Tone pairs',[['不是','bú shì'],['一个','yí gè']],'不 and 一 before a 4th tone: bú, yí','',[['en','Two short words also change before a fourth tone. The word for not, and the word for one. Both rise.'],['zh','不是',.7],['gap',1.4],['zh','一个',.7],['gap',1.4]]);
+P('Consonants',[['爸','bà'],['怕','pà']],'b = Polish p, no puff · p = Polish p + a puff','',[['en',"Now the consonants. Many come in pairs. The first sounds like a Polish p, t or k, with no puff of air. The second is the same sound with a strong puff of air. Hold your hand in front of your mouth and feel it."],['zh','爸',.7],['wait',.9],['zh','怕',.7],['gap',2.2]]);
+P('Consonants',PUFF.flatMap(p=>[[p[0],p[1]],[p[2],p[3]]]),'No puff, then puff: six pairs','',[['en','Six pairs. No puff, then puff.'],...PUFF.flatMap(p=>[['zh',p[0],.75],['wait',.5],['zh',p[2],.75],['gap',1.2]])]);
+P('Consonants',[['四','sì'],['诗','shī'],['西','xī']],'s = s · sh = sz · x = ś','',[['en','Good news: Mandarin has three hissing sounds close to the Polish ones. Listen to all three.'],['zh','四',.7],['wait',.7],['zh','诗',.7],['wait',.7],['zh','西',.7],['gap',2.6]]);
+INI.forEach(g=>g[3].forEach((x,k)=>P('Consonants',[[x[3],x[4]]],x[0]+'  =  '+plab(x)+'  ('+G[x[2]]+')','',[...(k?[]:[['en',g[2]]]),['zh',x[3],.75],['gap',1.5]])));
+const ANCH=[['ku','古','gǔ'],['chu','湖','hú'],['ci','鸡','jī'],['czy','知','zhī'],['ży','日','rì'],['ja','牙','yá'],['ło','我','wǒ']];
+P('From Polish',null,'Polish sound, then the Mandarin one','',[['en',"Now the bridge from Polish. You'll hear a Polish syllable, then the Mandarin syllable that matches it. Repeat the Mandarin one."]]);
+ANCH.forEach(a=>P('From Polish',[[a[1],a[2]]],'Polish '+a[0]+'  →  '+a[2],'',[['pl',a[0]],['wait',.5],['zh',a[1],.75],['gap',1.4]]));
+P('Vowel endings',null,'The rest of the syllable','',[['en','Now the vowel endings. Most read like Polish. Three are new: I\'ll tell you how to make each one.']]);
+const NEWV={};TRAPS.slice(0,3).forEach(t=>NEWV[t[0]]=t[5]);NEWV['-i']='After z, c, s, zh, ch, sh and r, the vowel on the screen is not the one it looks like. It sounds like Polish y.';
+FIN.forEach(g=>g[3].forEach((x,k)=>P('Vowel endings',[[x[3],x[4]]],x[0]+'  =  '+plab(x)+'  ('+G[x[2]]+')','',[...(k?[]:[['en',g[2]]]),...(NEWV[x[0]]?[['en',NEWV[x[0]]]]:[]),['zh',x[3],.75],['gap',1.6],...(NEWV[x[0]]?[['zh',x[3],.75],['gap',1.6]]:[])])));
+P('Vowel endings',[['路','lù'],['绿','lǜ']],'u and ü: road, green','',[['en','Hear the difference between u and the new rounded vowel.'],['zh','路',.7],['wait',.6],['zh','绿',.7],['gap',1.6]]);
+P('Traps',null,'Spellings that fool Polish eyes','',[['en',"Last, the spellings that fool Polish eyes. You'll hear the Polish syllable, then the Mandarin one. The screen shows the spelling."]]);
+TRAPS.filter(t=>t[6]).forEach(t=>P('Traps',t[6].map(a=>[a[1],(t[4].find(x=>x[0]===a[1])||[])[1]]),t[2],'',[...t[6].flatMap(a=>[['pl',a[0]],['wait',.5],['zh',a[1],.75],['gap',1.3]])]));
+const TONEOPT=['1st tone','2nd tone','3rd tone','4th tone'];
+P('Quiz',null,'Which tone?','',[['en','A short quiz. Listen, then tap what you hear.']]);
+[[0,1],[0,3],[1,2],[1,0],[2,2],[2,3]].forEach(([s,n])=>{const x=SETS[s][n];Q.push({z:x[0],a:TONEOPT[tone(x[1])-1],o:TONEOPT,fix:1,show:[[x[0],x[1]]]});P('Quiz',null,'Which tone?','Tap the tone',[['zh',x[0],.85],['quiz',Q.length-1]])});
+[['踢','tī','with a puff'],['鸡','jī','no puff']].forEach(([h,p,a])=>{Q.push({z:h,a,o:['no puff','with a puff'],fix:1,show:[[h,p]]});P('Quiz',null,'Puff or no puff?','Tap what you hear',[['zh',h,.85],['quiz',Q.length-1]])});
+Q.push({z:'绿',a:'lǜ',o:['lù','lǜ'],fix:1,show:[['绿','lǜ']]});P('Quiz',null,'Which vowel?','Tap what you hear',[['zh','绿',.85],['quiz',Q.length-1]]);
+P('Quiz',null,'Polish to pinyin','',[['en','Last part. Tap the pinyin for the Polish sound on the screen.']]);
+[['Polish ś',['x','s','sh']],['Polish cz',['zh','z','j']],['Polish c',['z','c','zh']],['Polish ł',['w','l','r']]].forEach(([q,o])=>{Q.push({z:null,a:o[0],o});P('Quiz',null,q+' is written as','Tap the pinyin',[['quiz',Q.length-1]])});
+P('Done',TN.slice(0,4).map(t=>[t.h,t.p]),"You've heard every sound in Mandarin.",'',[['en',"That's the end of lesson zero. You've heard every sound in Mandarin. Come back to this page whenever a sound feels unclear. Next, lesson one: introduce yourself."]]);
+const secs=[...new Set(steps.map(s=>s.s))];
+const starts=secs.map(n=>steps.findIndex(s=>s.s===n));
+
+/* runner */
+let i=0,run=0,playing=false,secsUsed=0,tick=null,score=0,asked=0;
+try{const d=JSON.parse(localStorage.getItem('mand-l0')||'{}');i=Math.min(d.i||0,steps.length-1);secsUsed=d.t||0}catch(e){}
+const saveP=()=>{try{localStorage.setItem('mand-l0',JSON.stringify({i,t:secsUsed}))}catch(e){}};
+const H=window.claude?.hot;
+const mm=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+function progress(){
+ $('fill').style.width=(i/steps.length*100)+'%';
+ $('clock').textContent=mm(secsUsed);
+ const si=secs.indexOf(steps[Math.min(i,steps.length-1)].s);
+ $('partno').textContent='Part '+(si+1)+' of '+secs.length;
+ $('steps').textContent=i>=steps.length-1&&!playing&&i>0?'finished':'about 15 min';
+}
+function show(st){
+ $('secname').textContent=st.s;
+ const hz=$('hz');hz.innerHTML=st.tk?ruby(st.tk):'';
+ hz.classList.toggle('long',!!st.tk&&st.tk.length>6);
+ $('en').textContent=st.en||'';
+ $('cue').textContent=st.cue||'';$('cue').className='';
+ $('opts').innerHTML='';
+}
+let got={};
+function quiz(n,my){return new Promise(res=>{
+ const q=Q[n],o=q.fix?q.o:[...q.o].sort(()=>Math.random()-.5);
+ $('opts').innerHTML=o.map(x=>`<button type="button" class="opt">${x}</button>`).join('');
+ $('opts').querySelectorAll('button').forEach(b=>b.onclick=async()=>{
+  if(my!==run)return;
+  const ok=b.textContent===q.a;if(!got[n]){got[n]=1;asked++;if(ok)score++}
+  $('opts').querySelectorAll('button').forEach(x=>{x.disabled=true;if(x.textContent===q.a)x.classList.add('ok')});
+  if(!ok)b.classList.add('no');
+  $('cue').textContent=ok?'Right':'It was: '+q.a;
+  if(q.show)$('hz').innerHTML=ruby(q.show);
+  if(S.enmode!=='off')await say(ok?'Right.':'Not quite. Look at the answer.','en',1);await sleep(900);res();
+ });
+})}
+async function exec(n,my){
+ const st=steps[n];show(st);let last=1.2;
+ for(const a of st.d){
+  if(my!==run)return false;
+  const [k,x,y]=a;
+  if(k==='zh')last=await say(x,'zh',+S.rate*(y||1));
+  else if(k==='en'){if(S.enmode==='off')await sleep(1300);else await say(x,'en',.95)}
+  else if(k==='pl'){$('cue').textContent='Polish: '+x;$('cue').className='';if(HASPL)await say(x,'pl',.85);else await sleep(1100)}
+  else if(k==='wait')await sleep(x*1000);
+  else if(k==='quiz')await quiz(x,my);
+  else if(k==='gap'){if(my!==run)return false;$('cue').textContent='Your turn, say it';$('cue').className='on';await sleep((last*(x||1)*+S.gap/1.6+.9)*1000);if(my===run){$('cue').textContent='';$('cue').className=''}}
+ }
+ return my===run;
+}
+async function loop(){
+ const my=++run;
+ while(playing&&i<steps.length){
+  const ok=await exec(i,my);if(!ok||my!==run)return;
+  if(i<steps.length-1)i++;else{playing=false;stopClock();$('play').textContent='Play again';if(asked)$('en').textContent='Quiz: '+score+' of '+asked+'. See you in lesson 1.';progress();saveP();return}
+  saveP();progress();
+ }
+}
+function startClock(){stopClock();tick=setInterval(()=>{secsUsed++;$('clock').textContent=mm(secsUsed);if(secsUsed%10===0)saveP()},1000)}
+function stopClock(){clearInterval(tick);tick=null}
+function pause(){playing=false;run++;if(syn)syn.cancel();stopClock();$('opts').querySelectorAll('button').forEach(b=>b.disabled=true);$('play').textContent=i>0?'Continue':'Start lesson';$('cue').className='';saveP()}
+let dlgOn=false;
+const dlgUI=on=>{const was=dlgOn;dlgOn=on;$('dlg2').textContent=on?'Stop':'Play all sounds, Mandarin only';if(was&&!on){progress();show(steps[i])}};
+function stopAll(){if(playing)pause();else{run++;if(syn)syn.cancel()}dlgUI(false)}
+async function allSounds(){
+ if(dlgOn){stopAll();return}
+ stopAll();if(!syn)return;
+ const my=++run;dlgUI(true);
+ const list=[...ALLI.map(x=>['Consonants',x]),...ALLF.map(x=>['Vowel endings',x])];
+ for(let n=0;n<list.length;n++){
+  if(my!==run)return;const [s,x]=list[n];
+  show({s:s+', Mandarin only',tk:[[x[3],x[4]]],en:x[0],cue:''});$('partno').textContent=(n+1)+' of '+list.length;
+  await say(x[3],'zh',+S.rate);if(my!==run)return;await sleep(900/+S.rate);
+ }
+ if(my===run)dlgUI(false)
+}
+$('dlg2').onclick=allSounds;
+function play(){
+ if(!syn){$('en').textContent='This browser has no speech voices. Try Safari or Chrome.';return}
+ if(i>=steps.length-1&&$('play').textContent==='Play again'){i=0;secsUsed=0;score=0;asked=0;got={}}
+ syn.cancel();playing=true;$('play').textContent='Pause';startClock();loop();
+}
+$('play').onclick=()=>{if(dlgOn)dlgUI(false);playing?pause():play()};
+const jump=d=>{
+ const cur=secs.indexOf(steps[i].s);let t=cur+d;
+ if(d<0&&i>starts[cur])t=cur;
+ t=Math.max(0,Math.min(secs.length-1,t));i=starts[t];
+ if(dlgOn){run++;if(syn)syn.cancel();dlgUI(false)}
+ const was=playing;if(playing){run++;if(syn)syn.cancel()}
+ progress();show(steps[i]);saveP();if(was){playing=true;loop()}
+};
+$('back').onclick=()=>jump(-1);$('next').onclick=()=>jump(1);
+$('reset').onclick=()=>{stopAll();i=0;secsUsed=0;score=0;asked=0;got={};saveP();progress();show(steps[0]);$('play').textContent='Start lesson'};
+H?.snapshot?.(()=>({i,t:secsUsed}));
+const boot=d=>{if(d&&typeof d.i==='number'){i=Math.min(d.i,steps.length-1);secsUsed=d.t||secsUsed}
+ progress();
+ if(i>0){show(steps[i]);$('play').textContent='Continue'}else{$('hz').innerHTML=ruby(TN.slice(0,4).map(t=>[t.h,t.p]))}};
+boot({});if(H?.ready)H.ready(d=>{if(d&&typeof d.i==='number')boot(d)});
+
+/* page sections */
+const lv=v=>54-(v-1)*11;
+const contour=t=>{const c=`var(--t${t.n.startsWith('n')?5:t.n[0]})`;
+ const grid=[1,2,3,4,5].map(v=>`<line x1="4" x2="96" y1="${lv(v)}" y2="${lv(v)}" stroke="#eae8ee" stroke-width="1"/>`).join('');
+ const shape=t.pts.length===1?`<circle cx="${t.pts[0][0]}" cy="${lv(t.pts[0][1])}" r="5" fill="${c}"/>`:`<polyline points="${t.pts.map(p=>p[0]+','+lv(p[1])).join(' ')}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="${t.pts.at(-1)[0]}" cy="${lv(t.pts.at(-1)[1])}" r="4.5" fill="${c}"/>`;
+ return `<svg viewBox="0 0 100 62" aria-hidden="true">${grid}${shape}</svg>`};
+$('tonecards').innerHTML=TN.map((t,n)=>`<button type="button" class="tone" data-say="${t.h}">${contour(t)}<span class="hz">${ruby([[t.h,t.p]])}</span><strong>${t.n}</strong><span>${t.d}</span><span>${t.h} = ${t.e}</span></button>`).join('');
+$('sets').innerHTML=SETS.map(s=>`<div class="set4"><div class="row">${s.map(x=>`<button type="button" class="chip" data-say="${x[0]}"><span class="hz">${ruby([[x[0],x[1]]])}</span><em>${x[2]}</em></button>`).join('')}</div><button type="button" class="all" data-seq="${s.map(x=>x[0]).join(',')}">Play all four</button></div>`).join('');
+$('pairs').innerHTML=PAIRS.map(r=>`<div class="prow"><b>${r[0]}</b><div>${r[1].map(w=>`<button type="button" class="chip" data-say="${w[0]}"><span class="hz">${ruby([[w[0],w[1]]])}</span><em>${w[2]}</em></button>`).join('')}</div></div>`).join('');
+$('legend').innerHTML=['exact','close','new','spell'].map(g=>badge(g)+' '+({exact:'same as Polish',close:'near enough to start with',new:'no Polish match',spell:'the spelling misleads'})[g]).map(x=>`<span>${x}</span>`).join('');
+$('map').innerHTML=MAP.map(m=>`<button type="button" class="mrow" data-say="${m[3]}"><span class="po">${m[0]}</span><span class="ar" aria-hidden="true">→</span><span class="pi">${m[1]}</span><span class="nt">${m[2]}</span><span class="ex">${ruby([[m[3],m[4]]])}</span></button>`).join('');
+const palate='<path d="M24,30 Q46,18 76,18 Q112,18 150,34" fill="none" stroke="#1c1b22" stroke-width="2.5" stroke-linecap="round"/><rect x="18" y="28" width="9" height="15" rx="3" fill="#fff" stroke="#1c1b22" stroke-width="2"/><rect x="18" y="62" width="9" height="13" rx="3" fill="#fff" stroke="#1c1b22" stroke-width="2"/><path d="M24,78 Q80,100 150,98" fill="none" stroke="#c9c6d1" stroke-width="2"/><text x="8" y="22" font-size="9" fill="#6b6875" font-family="Inter,sans-serif">teeth</text><text x="70" y="12" font-size="9" fill="#6b6875" font-family="Inter,sans-serif">roof of the mouth</text><path d="M34,26 L38,34" stroke="#6b6875" stroke-width="1"/><text x="38" y="42" font-size="8" fill="#6b6875" font-family="Inter,sans-serif">ridge</text>';
+$('mouths').innerHTML=MOUTH.map(m=>`<button type="button" class="mouth" data-seq="${m.ex}"><svg viewBox="0 0 160 104" role="img" aria-label="${m.d}">${palate}<path d="${m.tongue}" fill="none" stroke="#5b4bd6" stroke-width="11" stroke-linecap="round" opacity=".55"/><text x="112" y="74" font-size="9" fill="#5b4bd6" font-family="Inter,sans-serif">tongue</text></svg><strong>${m.t}</strong><div class="trio">${m.trio.map(x=>`<span><b>${x[0]}</b> = ${x[1]}</span>`).join('')}</div><span class="md">${m.d}</span></button>`).join('');
+const card=x=>`<button type="button" class="snd" data-say="${x[3]}"><span class="py">${x[0]}</span><span class="plh">${plab(x)}</span>${badge(x[2])}<span class="ex hz">${ruby([[x[3],x[4]]])}</span>${x[5]?`<small class="tag">${x[5]}</small>`:''}</button>`;
+const groups=A=>A.map(g=>`<div class="grp"><h3>${g[0]}</h3><p class="gs">${g[1]}</p><div class="snds">${g[3].map(card).join('')}</div></div>`).join('');
+$('inigroups').innerHTML=groups(INI);$('fingroups').innerHTML=groups(FIN);
+$('trapcards').innerHTML=TRAPS.map(t=>`<div class="trap"><h3>${t[2]}</h3>${badge(t[1])}<p>${t[3]}</p><div class="row">${t[4].map(x=>`<button type="button" class="chip" data-say="${x[0]}"><span class="hz">${ruby([[x[0],x[1]]])}</span></button>`).join('')}</div></div>`).join('');
+document.body.addEventListener('click',e=>{
+ const b=e.target.closest('[data-say],[data-seq],[data-pair]');if(!b||b.closest('#player'))return;
+ if(b.dataset.say)hear(b.dataset.say);else hearSeq((b.dataset.seq||b.dataset.pair).split(','));
+});
+
+/* games */
+const TG=SETS.flat();let tcur=null,tsc=0,tn=0;
+$('tgopts').innerHTML=TONEOPT.map(x=>`<button type="button" class="opt" disabled>${x}</button>`).join('');
+$('tgo').onclick=()=>{tcur=TG[Math.floor(Math.random()*TG.length)];$('tgres').textContent='';$('tgopts').querySelectorAll('.opt').forEach(b=>{b.className='opt';b.disabled=false});hear(tcur[0]);$('tgo').textContent='Play another'};
+$('tgopts').onclick=e=>{const b=e.target.closest('.opt');if(!b||!tcur||b.disabled)return;const a=TONEOPT[tone(tcur[1])-1],ok=b.textContent===a;tn++;if(ok)tsc++;
+ $('tgopts').querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.textContent===a)x.classList.add('ok')});if(!ok)b.classList.add('no');
+ $('tgres').textContent=(ok?'Right: ':'It was ')+tcur[0]+' '+tcur[1]+', '+tcur[2]+'. '+tsc+' of '+tn+' so far.'};
+const PQ=MAP.filter(m=>m[1].length<=2&&!/i$/.test(m[1])||['ian','ui','iu','un'].includes(m[1]));let pq=0;
+const pqShow=()=>{const m=PQ[pq%PQ.length];const pool=[...new Set(MAP.filter(x=>x[0]!==m[0]).map(x=>x[1]))].filter(x=>x!==m[1]).sort(()=>Math.random()-.5).slice(0,2);
+ $('pqq').textContent='Polish '+m[0]+' is pinyin…';$('pqres').textContent='';
+ $('pqopts').innerHTML=[m[1],...pool].sort(()=>Math.random()-.5).map(x=>`<button type="button" class="opt">${x}</button>`).join('')};
+$('pqopts').onclick=e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;const m=PQ[pq%PQ.length],ok=b.textContent===m[1];
+ $('pqopts').querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.textContent===m[1])x.classList.add('ok')});if(!ok)b.classList.add('no');
+ $('pqres').innerHTML=(ok?'Right. ':'It is '+m[1]+'. ')+'Example: '+m[3]+' '+m[4];hear(m[3])};
+$('pqnext').onclick=()=>{pq++;pqShow()};PQ.sort(()=>Math.random()-.5);pqShow();
+
+/* syllable reader */
+const IH={},FH={};ALLI.forEach(x=>IH[x[0]]=x);ALLF.forEach(x=>FH[x[0]]=x);
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u0307\u0309-\u036f]/g,'').normalize('NFC');
+const SAMPLE={};[...ALLI,...ALLF,...MAP.map(m=>[0,0,0,m[3],m[4]]),...TRAPS.flatMap(t=>t[4].map(x=>[0,0,0,x[0],x[1]])),...SETS.flat().map(x=>[0,0,0,x[0],x[1]]),...TN.map(t=>[0,0,0,t.h,t.p])].forEach(x=>{if([...x[3]].length===1)SAMPLE[norm(x[4])+tone(x[4])]=[x[3],x[4]]});
+const TONEN=['1st tone','2nd tone','3rd tone','4th tone','neutral tone'];
+function parse(raw){
+ let s=raw.normalize('NFC').trim().toLowerCase();if(!s)return null;
+ let t=0;const m=s.match(/[1-5]$/);if(m){t=+m[0];s=s.slice(0,-1)}
+ const tt=tone(s);if(tt<5)t=tt;
+ s=norm(s).replace(/v|u:/g,'ü');
+ if(!/^[a-zü]+$/.test(s))return {err:'Use letters only, with an optional tone number 1 to 5.'};
+ let ini='',fin=s;
+ for(const c of ['zh','ch','sh','b','p','m','f','d','t','n','l','g','k','h','j','q','x','r','z','c','s','y','w'])if(s.startsWith(c)&&s.length>c.length){ini=c;fin=s.slice(c.length);break}
+ let key=fin;
+ if(ini==='y'){key=fin.startsWith('u')?'ü'+fin.slice(1):(['i','in','ing'].includes(fin)?fin:'i'+fin);if(key==='ü')key='ü';if(key==='iou')key='iu'}
+ else if(ini==='w'){key=fin==='u'?'u':'u'+fin;if(key==='uei')key='ui';if(key==='uen')key='un'}
+ else if('jqx'.includes(ini)&&ini&&fin.startsWith('u'))key='ü'+fin.slice(1);
+ else if(['z','c','s','zh','ch','sh','r'].includes(ini)&&fin==='i')key='-i';
+ if(key==='üe'||key==='üan'||key==='ün'||key==='ü'){}
+ let bad='';
+ const k0=key.replace(/^-/,'');
+ if('jqx'.includes(ini)&&ini&&!/^[iü]/.test(key))bad=ini+' is only followed by i or ü sounds.';
+ else if(['g','k','h','f','z','c','s','zh','ch','sh','r'].includes(ini)&&/^[iü]/.test(k0)&&key!=='-i')bad=ini+' is never followed by an i or ü sound.';
+ else if(['b','p','m','f','d','t'].includes(ini)&&key[0]==='ü')bad=ini+' is never followed by ü.';
+ return {s,ini,fin,key,t,bad}
+}
+$('syl').oninput=()=>{const r=parse($('syl').value),o=$('sylout');
+ if(!r){o.innerHTML='';return}if(r.err){o.textContent=r.err;return}
+ const rows=[];
+ if(r.ini&&IH[r.ini]){const x=IH[r.ini];rows.push(`<div><b>${r.ini}</b><span>${plab(x)}</span>${badge(x[2])}</div>`)}
+ const f=FH[r.key];
+ if(r.ini==='y'||r.ini==='w')rows[0]=`<div><b>${r.ini}</b><span>spelling only: the ending below already starts with this sound</span></div>`;
+ if(f)rows.push(`<div><b>${r.key}</b><span>${plab(f)}</span>${badge(f[2])}${r.key!==r.fin?`<span style="color:var(--mut);font-size:13px">written ${r.fin}</span>`:''}${f[5]?`<span style="color:var(--mut);font-size:13px">${f[5]}</span>`:''}</div>`);
+ else rows.push(`<div><b>${r.fin}</b><span>not a Mandarin ending. Check the spelling.</span></div>`);
+ if(r.bad)rows.push(`<div><b>!</b><span>Not a Mandarin syllable: ${r.bad}</span></div>`);
+ if(r.t)rows.push(`<div><b class="t${r.t}">${r.t}</b><span>${TONEN[r.t-1]}</span></div>`);
+ const smp=SAMPLE[r.s+(r.t||'')]||(!r.t&&Object.entries(SAMPLE).find(([k])=>k.replace(/\d$/,'')===r.s)?.[1]);
+ if(smp)rows.push(`<div><button type="button" class="gbtn" data-say="${smp[0]}">Hear ${smp[0]} ${smp[1]}</button></div>`);
+ o.innerHTML=rows.join('')};
+}
+</script>
+</body>
+</html>

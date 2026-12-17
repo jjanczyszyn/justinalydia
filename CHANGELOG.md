@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add a "What I'm learning" section after Worlds (Catalan, Mandarin, drone flying), and host copies of the Catalan and Mandarin courses at /learning/catalan/ and /learning/mandarin/ (lesson 0 is each index; lessons link to each other; progress stays in the visitor's browser).
+
 - Remove the /ciis redirect to the CIIS course WhatsApp group.
 
 - Add /ciis redirect to the CIIS course student WhatsApp group.

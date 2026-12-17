@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mandarin 11: Out with friends</title>
+<meta name="claude:search" content="A daily beginner Mandarin lesson that plays as a guided 15-minute audio session, with large Chinese characters, tone-colored pinyin and English on screen. You press start, listen, repeat each line aloud in the pauses, learn a short word list and one grammar idea, then take a quick tap-to-answer test. A white page with thin rainbow accents and a large player card. Also called a Chinese course, shadowing drill or audio flashcards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1c1b22;--mut:#6b6875;--card:#ffffff;--soft:#f8f7fa;--line:#eae8ee;--acc:#5b4bd6;--jade:#0a7d63;--t1:#1d63c4;--t2:#178a4f;--t3:#b06a00;--t4:#c42d24;--t5:#8a8693;--rb:linear-gradient(90deg,#ff6b6b,#ffb347,#ffd84d,#6ad58a,#5ab8ff,#8f7cff,#e97bd6);--zh:"PingFang SC","Noto Sans SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,var(--zh);overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+h1,h2{line-height:1.1;margin:0 0 14px;font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5vw,46px);font-family:Inter,var(--zh)}
+h2{font-size:clamp(24px,3.4vw,32px)}
+h2::after{content:"";display:block;width:36px;height:3px;border-radius:3px;background:var(--rb);margin-top:12px}
+.eq span,.word b,.tk b{font-family:var(--zh)}
+button,select{font:inherit;min-height:44px;border-radius:12px;cursor:pointer}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+header.top{background:#fff;position:relative}
+header.top::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--rb)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media(min-width:900px){.top .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}}
+.top p{margin:0 0 10px;max-width:44ch;color:var(--mut)}
+.top p.eyebrow{font-size:14px;margin-bottom:14px}
+.top p.lead{font-size:18px;color:var(--ink)}
+.key{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.key span{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
+.key b{font-weight:600}
+.player{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,30px);box-shadow:0 12px 32px rgba(28,27,34,.06)}
+.player::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--rb)}
+#sec{font-size:14px;font-weight:500;color:var(--mut);margin:0 0 6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.stage{min-height:clamp(220px,32vh,300px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;padding:8px 0}
+.hz{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:2px 6px}
+.tk{display:inline-flex;flex-direction:column;align-items:center}
+.tk small{font-size:clamp(13px,2.2vw,18px);line-height:1.3;font-family:Inter,sans-serif}
+.tk b{font-weight:500;font-size:clamp(36px,7.5vw,62px);line-height:1.2;color:var(--ink)}
+.hz.long .tk b{font-size:clamp(22px,4.2vw,34px)}.hz.long .tk small{font-size:13px}.hz.xl .tk b{font-size:clamp(18px,3.4vw,28px)}.hz.xl .tk small{font-size:11px}
+.t1{color:var(--t1)}.t2{color:var(--t2)}.t3{color:var(--t3)}.t4{color:var(--t4)}.t5{color:var(--t5)}
+#en{font-size:clamp(17px,2.4vw,21px);margin:6px 0 0;min-height:1.4em}
+#cue{margin:0;min-height:1.6em;font-weight:500;color:var(--jade);display:flex;align-items:center;gap:8px}
+#cue.on::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--jade);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){#cue.on::before{animation:none}}
+#opts{display:grid;gap:8px;width:100%;max-width:420px}
+.opt{background:#fff;color:var(--ink);border:1px solid var(--line);text-align:left;padding:10px 14px}
+.opt.ok{border-color:var(--jade);background:#eef8f4}
+.opt.no{border-color:var(--t4);background:#fdf1f0}
+.bar{height:4px;background:var(--soft);border-radius:4px;overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:0;background:var(--rb);transition:width .4s}
+.meta{display:flex;justify-content:space-between;gap:12px;color:var(--mut);font-size:13px;margin-top:6px;flex-wrap:wrap}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:10px;margin-top:16px}
+.ctl button{border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:500}
+.ctl .main{background:var(--ink);border-color:var(--ink);color:#fff;font-size:17px;font-weight:600}
+.speed{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:14px;font-size:15px;color:var(--mut)}
+.speed output{min-width:3.2em;text-align:right}
+input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+.row2{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.row2 button,.dl button,.vrow button,#reset{border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:500;padding:6px 16px}
+details.set{margin-top:14px;border-top:1px solid var(--line);padding-top:6px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mut);font-size:15px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+select{border:1px solid var(--line);background:#fff;color:var(--ink);padding:6px 10px;font-size:16px;width:100%}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
+.note{font-size:14px;color:var(--mut);margin:12px 0 0}
+nav.chips{display:flex;gap:8px;overflow-x:auto;position:sticky;top:0;z-index:2;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav.chips a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
+section:nth-of-type(even){background:var(--soft)}
+.sub2{color:var(--mut);margin:0 0 24px;max-width:60ch}
+.dl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 20px}
+.dl .go{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600;padding:8px 20px}
+.chk{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:15px;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--acc)}
+.lines{display:grid;gap:10px}
+.line{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-align:left;color:var(--ink);font:inherit}
+.line.cur{box-shadow:inset 4px 0 0 #8f7cff;background:#faf9ff}
+.line .hz{justify-content:flex-start}
+.line .tk b{font-size:clamp(26px,4.6vw,36px)}.line .tk small{font-size:13px}
+.line p{margin:2px 0 0;color:var(--mut)}
+.pl{width:40px;height:40px;border-radius:50%;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;min-height:40px;padding:0}
+.pl::after{content:"";border-left:12px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:10px}
+.word{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 10px;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit}
+.word .tk b{font-size:36px}.word .tk small{font-size:14px}
+.word span{color:var(--mut);font-size:14px;text-align:center}
+.word.wide{grid-column:1/-1}
+.word small.tag{font-size:13px;color:var(--mut);text-align:center;border-top:1px solid var(--line);padding-top:6px;margin-top:2px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.rule{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.rule h3{margin:0 0 14px;font-size:17px;font-weight:600}
+.eq{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+.eq span{border-radius:10px;padding:5px 12px;font-size:22px;background:var(--soft);border:1px solid var(--line)}
+.eq span.k{border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--rb) border-box}
+.eq em{font-style:normal;color:var(--mut);font-size:14px}
+.rule p{margin:0;color:var(--mut);font-size:15px}
+.rule button{margin-top:12px;background:#fff;border:1px solid var(--line);color:var(--ink);padding:6px 14px}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.q{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}
+.q .top2{display:flex;align-items:center;gap:12px;font-weight:500}
+#score{font-size:18px;font-weight:600;margin:18px 0 0}
+.path{display:grid;gap:8px}
+.unit{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.unit b{font-weight:500}
+.unit .tr{height:32px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;position:relative}
+.unit .tr i{position:absolute;inset:0 auto 0 0;background:#efedf4}
+.unit .tr span{position:relative;display:block;padding:5px 10px;font-size:14px;color:var(--ink)}
+.unit.now .tr i{background:var(--rb);opacity:.45}
+@media(max-width:600px){.unit{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(36px,6vw,54px);font-weight:600;line-height:1}
+.facts{display:flex;flex-wrap:wrap;gap:36px;margin:0 0 28px}
+.facts div{display:grid;gap:4px}
+.facts small{color:var(--mut);font-size:15px}
+.chars{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.ch{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 12px;color:var(--ink);display:grid;gap:4px;justify-items:center;text-align:center;font:inherit}
+.ch .tk b{font-size:52px;line-height:1.15}.ch .tk small{font-size:15px}
+.ch strong{font-weight:500}
+.ch span.in{font-size:13px;color:var(--mut)}
+.ch small.tag{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:6px;margin-top:2px;width:100%}
+.ch.cur{box-shadow:inset 0 0 0 2px #8f7cff}
+footer{color:var(--mut);font-size:14px}
+/*NAV*/
+.lnav{position:relative;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:6px max(5vw,16px)}
+.lnav .in{position:relative;max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:8px;min-height:44px}
+.lnav .brand{font-weight:600;font-size:15px;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lnav a.pn{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-size:18px}
+.lnav a.pn:hover,.lnav summary:hover{border-color:var(--acc)}
+.lnav a.pn[aria-disabled]{opacity:.3;pointer-events:none}
+.lnav details{position:static}
+.lnav summary{list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-size:15px;font-weight:500;white-space:nowrap}
+.lnav summary::-webkit-details-marker{display:none}
+.lnav summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px)}
+.lnav details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.lnav .menu{position:absolute;right:0;top:calc(100% + 8px);width:min(360px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(28,27,34,.14);padding:8px}
+.lnav .menu::before{content:"";display:block;height:3px;border-radius:3px;background:var(--rb);margin:0 6px 6px}
+.lnav .menu h3{font-size:13px;font-weight:600;color:var(--mut);margin:12px 10px 4px}
+.lnav .menu a{display:grid;grid-template-columns:2.2em minmax(0,1fr);align-items:center;min-height:42px;padding:4px 10px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:15px}
+.lnav .menu a:hover{background:var(--soft)}
+.lnav .menu a b{font-weight:600;color:var(--mut);font-variant-numeric:tabular-nums}
+.lnav .menu a[aria-current]{background:var(--soft);font-weight:600}
+.lnav .menu a[aria-current] b{color:var(--acc)}
+.pnx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;max-width:1120px;margin:0 auto}
+.pnx a{display:block;border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--ink);text-decoration:none}
+.pnx a:hover{border-color:var(--acc)}
+.pnx a span{display:block;font-size:13px;color:var(--mut)}
+.pnx a strong{font-weight:600;font-size:17px}
+.pnx a.nx{text-align:right}
+@media(prefers-reduced-motion:no-preference){.lnav .menu{animation:nm .15s ease-out}@keyframes nm{from{opacity:0;transform:translateY(-4px)}}}
+/*/NAV*/
+</style>
+</head>
+<body><a href="/" style="display:inline-block;margin:12px 16px 0;font:13px/1.4 Inter,system-ui,sans-serif;color:#6b5a55;text-decoration:none">&larr; justinalydia.com</a>
+<!--NAV--><nav class="lnav" aria-label="Lessons"><div class="in"><span class="brand">Daily Mandarin</span><a class="pn" href="lesson-10.html" aria-label="Previous lesson: Lesson 10: Cooking at home" title="Lesson 10: Cooking at home">&larr;</a><details><summary>All lessons</summary><div class="menu"><h3>Start here</h3><a href="index.html"><b>0</b><span>Sounds and pinyin</span></a><h3>Week 1: Me</h3><a href="lesson-1.html"><b>1</b><span>Hello, I&#x27;m JJ</span></a><a href="lesson-2.html"><b>2</b><span>The languages I speak</span></a><a href="lesson-3.html"><b>3</b><span>Where I live</span></a><a href="lesson-4.html"><b>4</b><span>Numbers and my age</span></a><a href="lesson-5.html"><b>5</b><span>My day</span></a><a href="lesson-6.html"><b>6</b><span>My work</span></a><a href="lesson-7.html"><b>7</b><span>Review: all about me</span></a><h3>Week 2: Food and cafés</h3><a href="lesson-8.html"><b>8</b><span>At the café</span></a><a href="lesson-9.html"><b>9</b><span>What I eat</span></a><a href="lesson-10.html"><b>10</b><span>Cooking at home</span></a><a href="lesson-11.html" aria-current="page"><b>11</b><span>Out with friends</span></a><a href="lesson-12.html"><b>12</b><span>How it tastes</span></a><a href="lesson-13.html"><b>13</b><span>At the market</span></a><a href="lesson-14.html"><b>14</b><span>Review: food and cafés</span></a><h3>Week 3: Days and dates</h3><a href="lesson-15.html"><b>15</b><span>Days of the week</span></a><a href="lesson-16.html"><b>16</b><span>Dates and birthdays</span></a><a href="lesson-17.html"><b>17</b><span>What I did yesterday</span></a><a href="lesson-18.html"><b>18</b><span>My working day</span></a><a href="lesson-19.html"><b>19</b><span>When I have time</span></a><a href="lesson-20.html"><b>20</b><span>Review: days and dates</span></a></div></details><a class="pn" href="lesson-12.html" aria-label="Next lesson: Lesson 12: How it tastes" title="Lesson 12: How it tastes">&rarr;</a></div></nav><!--/NAV-->
+<header class="top band">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">Daily Mandarin, lesson 11 of 20: Out with friends</p>
+   <h1>我们点菜吧！</h1>
+   <p class="lead">A restaurant with friends. Go out to eat and order together, in 7 short lines.</p>
+   <p>Press start and follow the voice. Say every line out loud in the pauses. About 15 minutes.</p>
+   <div class="key" aria-label="Tone colors"><span class="t1"><b>ā</b> 1 high</span><span class="t2"><b>á</b> 2 rising</span><span class="t3"><b>ǎ</b> 3 dip</span><span class="t4"><b>à</b> 4 falling</span><span class="t5"><b>a</b> neutral</span></div>
+  </div>
+  <div class="player" id="player">
+   <p id="sec"><span id="secname">Ready when you are</span><span id="partno"></span></p>
+   <div class="stage" aria-live="polite">
+    <div id="hz" class="hz"></div>
+    <p id="en">14 new words, one grammar idea, a story to learn by heart</p>
+    <p id="cue"></p>
+    <div id="opts"></div>
+   </div>
+   <div class="bar"><i id="fill"></i></div>
+   <div class="meta"><span id="clock">0:00</span><span id="steps">about 15 min</span></div>
+   <div class="ctl">
+    <button id="back" type="button">Back</button>
+    <button id="play" class="main" type="button">Start lesson</button>
+    <button id="next" type="button">Skip</button>
+   </div>
+   <div class="speed"><label for="rate">Speed</label><input type="range" id="rate" min="0.5" max="1.2" step="0.05" value="0.8"><output id="ratev">0.8×</output></div>
+   <div class="row2"><button id="dlg2" type="button">Play story, Mandarin only</button></div>
+   <details class="set">
+    <summary>Voice and speed</summary>
+    <div class="grid2">
+     <div class="vrow"><label for="zv">Chinese voice<select id="zv"></select></label><button id="zt" type="button">Test</button></div>
+     <div class="vrow"><label for="ev">English voice<select id="ev"></select></label><button id="et" type="button">Test</button></div>
+     <label for="enmode">English in the lesson<select id="enmode"><option value="on">Spoken</option><option value="off">On screen only</option></select></label>
+     <label for="gap">Pause to repeat<select id="gap"><option value="1.1">Short</option><option value="1.6" selected>Medium</option><option value="2.3">Long</option></select></label>
+     <label for="pitch">Voice depth<select id="pitch"><option value="1" selected>Natural</option><option value="0.9">A little lower</option></select></label>
+    </div>
+    <p class="note">The voices come from your phone or computer. The best ones are listed first. On an iPhone you can download better voices in Settings, Accessibility, Spoken Content, Voices: under English, a male voice marked Enhanced or Premium, and under Chinese, a male voice. Then pick them here.</p>
+    <button id="reset" type="button" style="margin-top:12px">Start over from the beginning</button>
+   </details>
+  </div>
+ </div>
+</header>
+
+<nav class="chips scroll" aria-label="Sections">
+ <a href="#story">Story</a><a href="#words">Words</a><a href="#chars">Characters</a><a href="#grammar">Grammar</a><a href="#test">Test</a><a href="#path">1,000 words</a>
+</nav>
+
+<section id="story" class="band"><div class="wrap">
+ <h2>Your story</h2>
+ <p class="sub2">The 7 lines you learn by heart today. Tap any line to hear it, or play the whole story in Mandarin only.</p>
+ <div class="dl"><button id="dlg" class="go" type="button">Play story, Mandarin only</button><label class="chk" for="loop"><input type="checkbox" id="loop"> Repeat until I stop</label></div>
+ <div class="lines" id="lines"></div>
+</div></section>
+
+<section id="words" class="band"><div class="wrap">
+ <h2>14 new words</h2>
+ <p class="sub2">Tap a card to hear it. Colors show the tone of each syllable.</p>
+ <div class="words" id="wordgrid"></div>
+</div></section>
+
+<section id="chars" class="band"><div class="wrap">
+ <h2>12 characters, one by one</h2>
+ <p class="sub2">Every character from today, on its own. Tap one to hear it. This part is extra and not part of the 15-minute session.</p>
+ <div class="dl"><button id="chplay" class="go" type="button">Play all characters</button></div>
+ <div class="chars" id="charcards"></div>
+</div></section>
+
+<section id="grammar" class="band"><div class="wrap">
+ <h2>One idea: 跟 gēn … 一起 yì qǐ, together with</h2>
+ <p class="sub2">跟 + who + 一起 means together with someone. It goes before the verb.</p>
+ <div class="rules">
+  <div class="rule"><h3>Together with someone</h3><div class="eq"><span>我</span><span class="k">跟</span><span>朋友</span><span class="k">一起</span><span>去餐厅</span></div><p>I go to a restaurant with friends. 跟 + who + 一起 comes before the verb, never at the end.</p><button type="button" data-say="我跟朋友一起去餐厅。">Hear it</button></div>
+  <div class="rule"><h3>Ask someone along</h3><div class="eq"><span>你想</span><span class="k">跟</span><span>我们</span><span class="k">一起</span><span>来吗</span><em>?</em></div><p>Do you want to come with us? The same order in a question, with 吗 at the end.</p><button type="button" data-say="你想跟我们一起来吗？">Hear it</button></div>
+  <div class="rule"><h3>Bonus: let's</h3><div class="eq"><span>我们</span><span>点菜</span><span class="k">吧</span></div><p>Let's order. 吧 at the end turns a sentence into a suggestion.</p><button type="button" data-say="我们点菜吧！">Hear it</button></div>
+ </div>
+</div></section>
+
+<section id="test" class="band"><div class="wrap">
+ <h2>Quick test</h2>
+ <p class="sub2">Play each one and tap what it means. The guided lesson asks these too, plus three to say out loud.</p>
+ <div class="qs" id="qs"></div>
+ <p id="score"></p>
+</div></section>
+
+<section id="path" class="band"><div class="wrap">
+ <h2>20 lessons, about 240 words</h2>
+ <div class="facts">
+  <div><span class="big">14</span><small>new words a lesson</small></div>
+  <div><span class="big">6</span><small>lessons a week, 1 review day</small></div>
+  <div><span class="big">3</span><small>weeks for 20 lessons</small></div>
+ </div>
+ <p class="sub2">Each week mixes the standard beginner words with words from your own life, and ends with a review day. Lesson 11 is part of week 2, Food and cafés.</p>
+ <div class="path" id="units"></div>
+</div></section>
+<!--NAVB--><section class="band" aria-label="More lessons"><div class="pnx"><a class="pv" href="lesson-10.html"><span>&larr; Previous</span><strong>Lesson 10: Cooking at home</strong></a><a class="nx" href="lesson-12.html"><span>Next &rarr;</span><strong>Lesson 12: How it tastes</strong></a></div></section><!--/NAVB-->
+<footer class="band"><div class="wrap">Lesson 11. Your place in the lesson and your settings stay on this device only.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const L=[
+{t:[['晚上','wǎn shang'],['我','wǒ'],['跟','gēn'],['朋友','péng you'],['一起','yì qǐ'],['去','qù'],['餐厅','cān tīng'],['。']],e:'In the evening I go to a restaurant with friends.'},
+{t:[['我们','wǒ men'],['吃','chī'],['中餐','Zhōng cān'],['。']],e:'We eat Chinese food.'},
+{t:[['服务员','fú wù yuán'],['说','shuō'],['：'],['请','qǐng'],['坐','zuò'],['。']],e:'The waiter says: "Please sit down."'},
+{t:[['这','zhè'],['是','shì'],['菜单','cài dān'],['。']],e:'This is the menu.'},
+{t:[['他们','tā men'],['想','xiǎng'],['吃','chī'],['鱼','yú'],['。']],e:'They want to eat fish.'},
+{t:[['好的','hǎo de'],['，'],['我们','wǒ men'],['点菜','diǎn cài'],['吧','ba'],['！']],e:"OK, let's order!"},
+{t:[['你','nǐ'],['想','xiǎng'],['跟','gēn'],['我们','wǒ men'],['一起','yì qǐ'],['来','lái'],['吗','ma'],['？']],e:'Do you want to come with us?'}];
+const W=[
+['跟','gēn','with','跟 + person + 一起 goes before the verb, while Polish often puts z kimś at the end.'],['一起','yì qǐ','together'],['餐厅','cān tīng','restaurant'],
+['我们','wǒ men','we, us','们 makes a plural for people: 我们, 他们.'],['中餐','Zhōng cān','Chinese food'],['服务员','fú wù yuán','waiter, server','Also how you call a waiter over: 服务员！'],
+['坐','zuò','to sit','Also used for taking a bus or a plane.'],['这','zhè','this'],['菜单','cài dān','menu','菜 dish + 单 list.'],
+['他们','tā men','they, them','Used for any group of people.'],['好的','hǎo de','OK, sure'],['点菜','diǎn cài','to order food','点 here means to pick from a menu, not o\'clock.'],
+['吧','ba',"let's",'At the end of a suggestion: 我们点菜吧.'],['来','lái','to come']];
+const Q=[
+{z:'晚上我跟朋友一起去餐厅。',a:'In the evening I go to a restaurant with friends.',o:['In the evening I go to a restaurant with friends.','In the evening I go to a café with friends.','In the morning I go to a restaurant with friends.']},
+{z:'菜单',a:'menu',o:['menu','restaurant','waiter, server']},
+{z:'他们想吃鱼。',a:'They want to eat fish.',o:['They want to eat fish.','We want to eat fish.','They want to eat meat.']},
+{z:'一起',a:'together',o:['together','to come','we, us']},
+{z:'你想跟我们一起来吗？',a:'Do you want to come with us?',o:['Do you want to come with us?','Do you want to go with them?','Do you want to order?']}];
+const SAY=[1,2,5];
+const C=[
+['跟','gēn','to follow, with','跟','足 foot on the left.'],
+['餐','cān','meal','餐厅','食 food at the bottom.'],
+['厅','tīng','hall','餐厅','厂 on the outside, 丁 inside gives the sound.'],
+['们','men','plural for people','我们','亻 person on the left, 门 on the right gives the sound.'],
+['服','fú','clothes, to serve','服务员',''],
+['务','wù','task, affair','服务员',''],
+['员','yuán','member, staff','服务员','口 on top, 贝 shell below.'],
+['坐','zuò','to sit','坐','Two people 人 sitting on the ground 土.'],
+['这','zhè','this','这','辶 walking at the bottom left.'],
+['他','tā','he, him','他们','亻 person on the left.'],
+['吧','ba','suggestion word','吧','口 mouth on the left, 巴 on the right gives the sound, as in 巴塞罗那.'],
+['来','lái','to come','来','']];
+const CW={'餐厅':'cān tīng','我们':'wǒ men','服务员':'fú wù yuán','他们':'tā men'};
+const SAYW={'们':'我们'};
+const U=[['Me','name, languages, home, numbers, your day, work',1,7],['Food and cafés','ordering, what you eat, cooking, tastes, shopping',8,14],['Days and dates','days of the week, dates, what you did, your working day',15,20]];
+
+const tone=s=>{const m=['āēīōūǖ','áéíóúǘ','ǎěǐǒǔǚ','àèìòùǜ'];for(let i=0;i<4;i++)if([...s].some(c=>m[i].includes(c)))return i+1;return 5};
+const ruby=tk=>tk.map(([h,p])=>{
+ if(!p)return `<span class="tk"><small>&nbsp;</small><b>${h}</b></span>`;
+ const s=p.split(' '),c=[...h];
+ if(s.length===c.length)return c.map((ch,i)=>`<span class="tk t${tone(s[i])}"><small>${s[i]}</small><b>${ch}</b></span>`).join('');
+ return `<span class="tk t5"><small>${p}</small><b>${h}</b></span>`}).join('');
+const zt=l=>l.t.map(x=>x[0]).join('');
+const wt=w=>[[w[0],w[1]]];
+
+/* settings */
+const S={rate:'0.8',gap:'1.6',pitch:'1',zv:'',ev:'',enmode:'on'};
+try{Object.assign(S,JSON.parse(localStorage.getItem('mand-set2')||'{}'))}catch(e){}
+const saveS=()=>{try{localStorage.setItem('mand-set2',JSON.stringify(S))}catch(e){}};
+const rv=()=>{$('ratev').textContent=(+S.rate).toFixed(2).replace(/0$/,'')+'×'};
+['rate','gap','pitch','enmode'].forEach(k=>{$(k).value=S[k];$(k).oninput=$(k).onchange=()=>{S[k]=$(k).value;saveS();if(k==='rate')rv()}});rv();
+const syn=window.speechSynthesis;
+let VS=[];
+const BAD=/albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|novelty/i;
+const vscore=(v,male)=>(BAD.test(v.name)?-20:0)+(/enhanced|premium|natural|neural|online/i.test(v.name)?6:0)+(male.test(v.name)?4:0)+(/google/i.test(v.name)?2:0)+(/en-(US|GB)/i.test(v.lang)?1:0);
+function voices(){
+ if(!syn)return;
+ VS=syn.getVoices();
+ const zh=VS.filter(v=>/^zh[-_](CN|Hans)|^cmn/i.test(v.lang)),zh2=zh.length?zh:VS.filter(v=>/^zh/i.test(v.lang)&&!/HK|yue/i.test(v.lang));
+ const en=VS.filter(v=>/^en/i.test(v.lang));
+ const fill=(sel,list,key,want)=>{
+  if(!list.length){sel.innerHTML='<option value="">Default</option>';return}
+  list=[...list].sort((a,b)=>vscore(b,want)-vscore(a,want));
+  const def=list.find(v=>v.name===S[key])||list[0];
+  sel.innerHTML=list.map(v=>`<option${v===def?' selected':''}>${v.name.replace(/[<&]/g,'')}</option>`).join('');
+  S[key]=def.name;
+ };
+ fill($('zv'),zh2,'zv',/li-?mu|yunxi|yunjian|yunyang|kangkang|male|男/i);
+ fill($('ev'),en,'ev',/daniel|arthur|aaron|evan|nathan|tom\b|oliver|gordon|lee\b|rishi|alex\b|guy|andrew|brian|christopher|davis|eric|ryan|roger|steffan|uk english male|male/i);
+}
+if(syn){voices();syn.onvoiceschanged=voices}
+$('zv').onchange=()=>{S.zv=$('zv').value;saveS()};
+$('ev').onchange=()=>{S.ev=$('ev').value;saveS()};
+$('zt').onclick=()=>{stopAll();say('你好！我叫JJ。很高兴认识你！','zh',+S.rate)};
+$('et').onclick=()=>{stopAll();say('Hello. This is how the English voice sounds.','en',.95)};
+
+const keep=[];
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function say(text,lang,rate){return new Promise(res=>{
+ if(!syn){setTimeout(()=>res(1),700);return}
+ const u=new SpeechSynthesisUtterance(text);
+ u.lang=lang==='zh'?'zh-CN':'en-US';
+ const v=VS.find(x=>x.name===(lang==='zh'?S.zv:S.ev));if(v)u.voice=v;
+ u.rate=Math.max(.4,Math.min(1.4,rate));u.pitch=+S.pitch;
+ const t0=performance.now(),est=(lang==='zh'?text.length*.42:text.split(' ').length*.42)/u.rate+2;
+ let done=false;const fin=()=>{if(done)return;done=true;clearTimeout(to);res(Math.max(.6,(performance.now()-t0)/1000))};
+ const to=setTimeout(fin,est*2000);u.onend=fin;u.onerror=fin;
+ keep.push(u);if(keep.length>30)keep.shift();
+ syn.speak(u);
+})}
+
+/* lesson script */
+const steps=[];
+const P=(s,tk,en,cue,d)=>steps.push({s,tk,en,cue,d});
+const story=L.map(zt).join('');
+P('Welcome',[["餐厅", "cān tīng"]],"Lesson 11: A restaurant with friends.",'',[['en',"Welcome to lesson eleven. Today you go out to a restaurant with friends. Listen first, then repeat every line out loud."]]);
+P('Listen',null,'Just listen to the whole story.','',[['en','First, just listen to the whole story.']]);
+L.forEach(l=>P('Listen',l.t,l.e,'',[['zh',zt(l)],['wait',.5],['en',l.e],['wait',.4]]));
+P('Words',null,"14 new words",'',[['en',"Now the new words. You'll hear the meaning, then the word slowly and at normal speed. Repeat it each time."]]);
+W.forEach(w=>P('Words',wt(w),w[2],'',[['en',w[2]],['zh',w[0],.75],['gap',1.4],['zh',w[0]],['gap',1.2]]));
+P('Words',null,'Again. What does it mean?','',[['en','Again, a little faster. Hear the word, say what it means, then check.']]);
+W.forEach(w=>P('Words',wt(w),'','What does it mean?',[['zh',w[0]],['wait',2.5],['show',w[2]],['en',w[2]],['wait',.3]]));
+P('Grammar',[['跟','gēn'],['朋友','péng you'],['一起','yì qǐ']],'跟 + who + 一起 = together with','',[['en','One grammar idea today: doing things together. Listen.'],['zh','跟朋友一起',.7],['en','Together with friends. This part comes before the verb, never at the end.'],['en','In the evening I go to a restaurant with friends.'],['zh',zt(L[0]),.75],['gap',1.4]]);
+P('Grammar',L[6].t,'跟我们一起 = with us','',[['en','The same pattern in a question. Do you want to come with us?'],['zh',zt(L[6]),.75],['gap',1.4]]);
+P('Grammar',L[5].t,"吧 = let's",'',[['en','A bonus. Put this word at the end to make a suggestion.'],['zh','吧',.7],['en',"OK, let's order!"],['zh',zt(L[5]),.75],['gap',1.6]]);
+P('Repeat',null,'Line by line. Repeat after me.','',[['en','Now the story, line by line. Repeat right after me. Slowly, then at normal speed.']]);
+L.forEach(l=>P('Repeat',l.t,l.e,'',[['en',l.e],['zh',zt(l),.7],['gap',1.3],['zh',zt(l)],['gap',1.2]]));
+P('Memorize',null,'Build the story from memory','',[['en','Now we build it up, a line or two at a time, then the whole story. Listen, then say it on your own in the pause.']]);
+const MH=story.length>50?Math.ceil(L.length/2):L.length;const mem=(a,b)=>{for(let k=a+1;k<b;k++){const part=L.slice(a,k+1);P('Memorize',part.flatMap(l=>l.t),'Lines '+(a+1)+' to '+(k+1),'',[['zh',part.map(zt).join('')],['gap',1.15,'Now you, from memory']])}};mem(0,MH);if(MH<L.length){mem(MH,L.length);P('Memorize',L.flatMap(l=>l.t),'All '+L.length+' lines','',[['zh',story],['gap',1.15,'Now you, from memory']])}
+P('Recall',null,'English first, then you say it in Chinese','',[['en',"Next round. I'll say a line in English. Say it in Chinese before you hear it."]]);
+L.forEach(l=>P('Recall',null,l.e,'Say it in Chinese',[['en',l.e],['wait',4],['tk',l.t],['zh',zt(l)],['gap',1]]));
+P('Test',null,'Quick test','',[['en','Quick test. Listen, then tap what it means.']]);
+Q.forEach((q,n)=>P('Test',null,'','Tap the meaning',[['zh',q.z],['quiz',n]]));
+SAY.forEach(n=>{const l=L[n];P('Test',null,'Say it in Chinese: '+l.e,'Say it now',[['en','Say it in Chinese: '+l.e],['wait',4.5],['tk',l.t],['zh',zt(l)],['gap',1]])});
+P('Done',L.flatMap(l=>l.t),'Your whole story','',[['en','One last time, your whole story. Say it along with me.'],['zh',story,.9],['wait',.6],['en',"That's the end of lesson eleven. You can now say who you do things with, and make a suggestion. Tomorrow: tastes."]]);
+
+const secs=[...new Set(steps.map(s=>s.s))];
+const starts=secs.map(n=>steps.findIndex(s=>s.s===n));
+
+/* runner */
+let i=0,run=0,playing=false,secsUsed=0,tick=null,score=0,asked=0;
+try{const d=JSON.parse(localStorage.getItem('mand-l11')||'{}');i=Math.min(d.i||0,steps.length-1);secsUsed=d.t||0}catch(e){}
+const saveP=()=>{try{localStorage.setItem('mand-l11',JSON.stringify({i,t:secsUsed}))}catch(e){}};
+const H=window.claude?.hot;
+const mm=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+function progress(){
+ $('fill').style.width=(i/steps.length*100)+'%';
+ $('clock').textContent=mm(secsUsed);
+ const si=secs.indexOf(steps[Math.min(i,steps.length-1)].s);
+ $('partno').textContent='Part '+(si+1)+' of '+secs.length;
+ $('steps').textContent=i>=steps.length-1&&!playing&&i>0?'finished':'about 15 min';
+}
+function show(st){
+ $('secname').textContent=st.s;
+ const hz=$('hz');hz.innerHTML=st.tk?ruby(st.tk):'';
+ hz.classList.toggle('long',!!st.tk&&st.tk.length>10);hz.classList.toggle('xl',!!st.tk&&st.tk.length>40);
+ $('en').textContent=st.en||'';
+ $('cue').textContent=st.cue||'';$('cue').className='';
+ $('opts').innerHTML='';
+}
+let got={};
+function quiz(n,my){return new Promise(res=>{
+ const q=Q[n],o=[...q.o].sort(()=>Math.random()-.5);
+ $('opts').innerHTML=o.map(x=>`<button type="button" class="opt">${x}</button>`).join('');
+ $('opts').querySelectorAll('button').forEach(b=>b.onclick=async()=>{
+  if(my!==run)return;
+  const ok=b.textContent===q.a;if(!got[n]){got[n]=1;asked++;if(ok)score++}
+  $('opts').querySelectorAll('button').forEach(x=>{x.disabled=true;if(x.textContent===q.a)x.classList.add('ok')});
+  if(!ok)b.classList.add('no');
+  $('cue').textContent=ok?'Right':'It means: '+q.a;
+  if(S.enmode!=='off')await say(ok?'Right.':'It means: '+q.a,'en',1);await sleep(900);res();
+ });
+})}
+async function exec(n,my){
+ const st=steps[n];show(st);let last=1.5;
+ for(const a of st.d){
+  if(my!==run)return false;
+  const [k,x,y,z]=a;
+  if(k==='zh')last=await say(x,'zh',+S.rate*(y||1));
+  else if(k==='en'){if(S.enmode==='off')await sleep(1300);else await say(x,'en',.95)}
+  else if(k==='wait')await sleep(x*1000);
+  else if(k==='show')$('en').textContent=x;
+  else if(k==='tk'){$('hz').innerHTML=ruby(x);$('hz').classList.toggle('long',x.length>10);$('hz').classList.toggle('xl',x.length>40)}
+  else if(k==='quiz')await quiz(x,my);
+  else if(k==='gap'){if(my!==run)return false;$('cue').textContent=y||'Your turn, say it';$('cue').className='on';await sleep((last*(x||1)*+S.gap+.8)*1000);if(my===run){$('cue').textContent='';$('cue').className=''}}
+ }
+ return my===run;
+}
+async function loop(){
+ const my=++run;
+ while(playing&&i<steps.length){
+  const ok=await exec(i,my);if(!ok||my!==run)return;
+  if(i<steps.length-1)i++;else{playing=false;stopClock();$('play').textContent='Play again';if(asked)$('en').textContent='Test score: '+score+' of '+asked+'. See you tomorrow.';progress();saveP();return}
+  saveP();progress();
+ }
+}
+function startClock(){stopClock();tick=setInterval(()=>{secsUsed++;$('clock').textContent=mm(secsUsed);if(secsUsed%10===0)saveP()},1000)}
+function stopClock(){clearInterval(tick);tick=null}
+function pause(){playing=false;run++;if(syn)syn.cancel();stopClock();$('opts').querySelectorAll('button').forEach(b=>b.disabled=true);$('play').textContent=i>0?'Continue':'Start lesson';$('cue').className='';saveP()}
+let dlgOn=false;
+const dlgUI=on=>{dlgOn=on;$('dlg').textContent=$('dlg2').textContent=on?'Stop':'Play story, Mandarin only';if(!on)document.querySelectorAll('.line.cur').forEach(x=>x.classList.remove('cur'))};
+function stopAll(){if(playing)pause();else{run++;if(syn)syn.cancel()}dlgUI(false);chUI(false)}
+const chUI=on=>{const cp=$('chplay');if(!cp)return;cp.textContent=on?'Stop':'Play all characters';if(!on)document.querySelectorAll('.ch.cur').forEach(x=>x.classList.remove('cur'))};
+async function dialogue(){
+ if(dlgOn){stopAll();return}
+ stopAll();if(!syn)return;
+ const my=++run;dlgUI(true);
+ do{for(let n=0;n<L.length;n++){
+  if(my!==run)return;
+  document.querySelectorAll('.line').forEach((b,j)=>b.classList.toggle('cur',j===n));
+  show({s:'Story, Mandarin only',tk:L[n].t,en:'',cue:''});$('partno').textContent='Line '+(n+1)+' of '+L.length;
+  await say(zt(L[n]),'zh',+S.rate);if(my!==run)return;await sleep(450/+S.rate);
+ }await sleep(900)}while($('loop').checked&&my===run);
+ if(my===run){dlgUI(false);progress()}
+}
+$('dlg').onclick=dialogue;$('dlg2').onclick=dialogue;
+function play(){
+ if(!syn){$('en').textContent='This browser has no speech voices. Try Safari or Chrome.';return}
+ if(i>=steps.length-1&&$('play').textContent==='Play again'){i=0;secsUsed=0;score=0;asked=0;got={}}
+ syn.cancel();playing=true;$('play').textContent='Pause';startClock();loop();
+}
+$('play').onclick=()=>{if(dlgOn)dlgUI(false);if($('chplay').textContent==='Stop'){run++;if(syn)syn.cancel();chUI(false)}playing?pause():play()};
+const jump=d=>{
+ const cur=secs.indexOf(steps[i].s);let t=cur+d;
+ if(d<0&&i>starts[cur])t=cur;
+ t=Math.max(0,Math.min(secs.length-1,t));i=starts[t];
+ const was=playing;if(playing){run++;if(syn)syn.cancel()}
+ progress();show(steps[i]);saveP();if(was){playing=true;loop()}
+};
+$('back').onclick=()=>jump(-1);$('next').onclick=()=>jump(1);
+$('reset').onclick=()=>{stopAll();i=0;secsUsed=0;score=0;asked=0;got={};saveP();progress();show(steps[0]);$('play').textContent='Start lesson'};
+H?.snapshot?.(()=>({i,t:secsUsed}));
+const boot=d=>{if(d&&typeof d.i==='number'){i=Math.min(d.i,steps.length-1);secsUsed=d.t||secsUsed}
+ progress();
+ if(i>0){show(steps[i]);$('play').textContent='Continue'}else{$('hz').innerHTML=ruby([["餐厅", "cān tīng"]])}};
+boot({});if(H?.ready)H.ready(d=>{if(d&&typeof d.i==='number')boot(d)});
+
+/* tap to hear (pauses the lesson) */
+const hear=t=>{if(!syn)return;stopAll();say(t,'zh',+S.rate)};
+$('lines').innerHTML=L.map((l,n)=>`<button type="button" class="line" data-n="${n}"><span class="pl" aria-hidden="true"></span><span><span class="hz">${ruby(l.t)}</span><p>${l.e}</p></span></button>`).join('');
+$('lines').onclick=e=>{const b=e.target.closest('.line');if(b)hear(zt(L[+b.dataset.n]))};
+$('wordgrid').innerHTML=W.map((w,n)=>`<button type="button" class="word${[...w[0]].length>5?' wide':''}" data-n="${n}"><span class="hz">${ruby(wt(w))}</span><span>${w[2]}</span>${w[3]?`<small class="tag">Note: ${w[3]}</small>`:''}</button>`).join('');
+$('wordgrid').onclick=e=>{const b=e.target.closest('.word');if(b)hear(W[+b.dataset.n][0])};
+document.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>hear(b.dataset.say));
+let ts=0,ta=0;
+$('qs').innerHTML=Q.map((q,n)=>`<div class="q" data-n="${n}"><div class="top2"><button type="button" class="pl" aria-label="Play question ${n+1}"></button>Question ${n+1}</div>${[...q.o].sort(()=>Math.random()-.5).map(x=>`<button type="button" class="opt">${x}</button>`).join('')}</div>`).join('');
+$('qs').onclick=e=>{
+ const box=e.target.closest('.q');if(!box)return;const q=Q[+box.dataset.n];
+ if(e.target.classList.contains('pl')){hear(q.z);return}
+ const b=e.target.closest('.opt');if(!b||box.dataset.done)return;
+ box.dataset.done=1;ta++;const ok=b.textContent===q.a;if(ok)ts++;
+ box.querySelectorAll('.opt').forEach(x=>{if(x.textContent===q.a)x.classList.add('ok')});if(!ok)b.classList.add('no');
+ $('score').textContent=ts+' of '+ta+' right';
+};
+const csay=c=>SAYW[c[0]]||c[0];
+$('charcards').innerHTML=C.map((c,n)=>`<button type="button" class="ch" data-n="${n}"><span class="hz">${ruby([[c[0],c[1]]])}</span><strong>${c[2]}</strong><span class="in">${c[3]===c[0]?'A word on its own':'In '+c[3]+(CW[c[3]]?' '+CW[c[3]]:'')}</span>${c[4]?`<small class="tag">${c[4]}</small>`:''}</button>`).join('');
+$('charcards').onclick=e=>{const b=e.target.closest('.ch');if(b)hear(csay(C[+b.dataset.n]))};
+$('chplay').onclick=async()=>{
+ if($('chplay').textContent==='Stop'){stopAll();return}
+ stopAll();if(!syn)return;const my=++run;chUI(true);
+ const cards=[...document.querySelectorAll('.ch')];
+ for(let n=0;n<C.length;n++){if(my!==run)break;cards.forEach((b,j)=>b.classList.toggle('cur',j===n));
+  await say(csay(C[n]),'zh',+S.rate);if(my!==run)break;await sleep(350);if(S.enmode!=='off')await say(C[n][2]+(SAYW[C[n][0]]?'. Heard inside a longer word.':''),'en',.95);if(my!==run)break;await sleep(600)}
+ if(my===run)chUI(false)};
+$('units').innerHTML=U.map((u,n)=>`<div class="unit${n===1?' now':''}"><b>Week ${n+1}. ${u[0]}</b><div class="tr"><i style="width:${Math.round(u[3]/20*100)}%"></i><span>Lessons ${u[2]} to ${u[3]}: ${u[1]}</span></div></div>`).join('');
+}
+</script>
+</body>
+</html>

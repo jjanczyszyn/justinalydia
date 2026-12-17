@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalan 3: Your work</title>
+<meta name="claude:search" content="A daily beginner Catalan lesson that plays as a guided 15-minute audio session, with the Catalan text large, a small sound line in Polish-style spelling and the English below. You listen, repeat each line aloud in the pauses, learn a short word list and one grammar idea, then take a quick tap-to-answer test. A white page with thin rainbow accents and a large player card. Also called a language course, shadowing drill or audio flashcards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1c1b22;--mut:#6b6875;--soft:#f8f7fa;--line:#eae8ee;--acc:#5b4bd6;--jade:#0a7d63;--red:#c42d24;--rb:linear-gradient(90deg,#ff6b6b,#ffb347,#ffd84d,#6ad58a,#5ab8ff,#8f7cff,#e97bd6)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+h1,h2{line-height:1.1;margin:0 0 14px;font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5vw,46px)}
+h2{font-size:clamp(24px,3.4vw,32px)}
+h2::after{content:"";display:block;width:36px;height:3px;border-radius:3px;background:var(--rb);margin-top:12px}
+h3{margin:0 0 12px;font-size:17px;font-weight:600}
+button,select{font:inherit;min-height:44px;border-radius:12px;cursor:pointer}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+header.top{background:#fff;position:relative}
+header.top::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--rb)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media(min-width:900px){.top .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}}
+.top p{margin:0 0 10px;max-width:44ch;color:var(--mut)}
+.lmenu{margin:0 0 14px;font-size:15px}
+.lmenu summary{cursor:pointer;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px;list-style:none;background:#fff;color:var(--ink);font-weight:500}
+.lmenu summary::-webkit-details-marker{display:none}
+.lmenu summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg) translateY(-2px)}
+.lmenu[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.lmenu ol{list-style:none;margin:10px 0 0;padding:6px;border:1px solid var(--line);border-radius:14px;background:#fff;max-height:60vh;overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:2px;box-shadow:0 12px 32px rgba(28,27,34,.08)}
+.lmenu li a,.lmenu li span{display:flex;gap:10px;padding:10px 12px;border-radius:10px;color:var(--ink);text-decoration:none;min-height:44px;align-items:center}
+.lmenu li a:hover,.lmenu li a:focus-visible{background:var(--soft)}
+.lmenu li b{min-width:1.8em;color:var(--mut);font-weight:500}
+.lmenu li.now span{background:var(--soft);font-weight:500}
+.lmenu li.now span::before{content:"";width:4px;align-self:stretch;border-radius:4px;background:var(--rb)}
+.pn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-bottom:14px}
+.pn a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;background:#fff;min-height:44px}
+.pn a:hover,.pn a:focus-visible{background:var(--soft)}
+.top p.eyebrow{font-size:14px;margin-bottom:14px}
+.top p.lead{font-size:18px;color:var(--ink)}
+.player{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,30px);box-shadow:0 12px 32px rgba(28,27,34,.06)}
+.player::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--rb)}
+#sec{font-size:14px;font-weight:500;color:var(--mut);margin:0 0 6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.stage{min-height:clamp(220px,32vh,300px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;padding:8px 0}
+.ca{display:grid;gap:2px;justify-items:center}
+.ca b{font-weight:500;font-size:clamp(30px,6vw,50px);line-height:1.15}
+.ca small{font-size:clamp(14px,2vw,17px);color:var(--acc);letter-spacing:.01em}
+.ca.long b{font-size:clamp(19px,3.2vw,26px)}.ca.long small{font-size:13px}
+.ca.long{gap:0}
+.ca.long>span{display:grid;justify-items:center;margin-bottom:4px}
+.nors .ca small,.nors .rs{display:none}
+#en{font-size:clamp(17px,2.4vw,21px);margin:6px 0 0;min-height:1.4em}
+#cue{margin:0;min-height:1.6em;font-weight:500;color:var(--jade);display:flex;align-items:center;gap:8px}
+#cue.on::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--jade);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){#cue.on::before{animation:none}.bar i{transition:none}}
+#opts{display:grid;gap:8px;width:100%;max-width:420px}
+.opt{background:#fff;color:var(--ink);border:1px solid var(--line);text-align:left;padding:10px 14px}
+.opt.ok{border-color:var(--jade);background:#eef8f4}
+.opt.no{border-color:var(--red);background:#fdf1f0}
+.bar{height:4px;background:var(--soft);border-radius:4px;overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:0;background:var(--rb);transition:width .4s}
+.meta{display:flex;justify-content:space-between;gap:12px;color:var(--mut);font-size:13px;margin-top:6px;flex-wrap:wrap}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:10px;margin-top:16px}
+.ctl button{border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:500}
+.ctl .main{background:var(--ink);border-color:var(--ink);color:#fff;font-size:17px;font-weight:600}
+.speed{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:14px;font-size:15px;color:var(--mut)}
+.speed output{min-width:3.2em;text-align:right}
+input[type=range]{width:100%;height:44px;accent-color:var(--acc)}
+.row2{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.row2 button,.vrow button,#reset{border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:500;padding:6px 16px}
+details.set{margin-top:14px;border-top:1px solid var(--line);padding-top:6px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mut);font-size:15px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+select{border:1px solid var(--line);background:#fff;color:var(--ink);padding:6px 10px;font-size:16px;width:100%}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
+.note{font-size:14px;color:var(--mut);margin:12px 0 0}
+#warn{color:var(--red)}
+nav.chips{display:flex;gap:8px;overflow-x:auto;position:sticky;top:0;z-index:2;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav.chips a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
+section:nth-of-type(even){background:var(--soft)}
+.sub2{color:var(--mut);margin:0 0 24px;max-width:62ch}
+.dl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 20px}
+.dl .go{background:var(--ink);border:1px solid var(--ink);color:#fff;font-weight:600;padding:8px 20px}
+.chk{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:15px;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--acc)}
+.lines{display:grid;gap:10px}
+.line{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-align:left;color:var(--ink);font:inherit}
+.line.cur{box-shadow:inset 4px 0 0 #8f7cff;background:#faf9ff}
+.line b{font-size:clamp(21px,3.4vw,27px);font-weight:500;display:block;line-height:1.3}
+.rs{display:block;color:var(--acc);font-size:14px}
+.line p{margin:2px 0 0;color:var(--mut)}
+.pl{width:40px;height:40px;border-radius:50%;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;min-height:40px;padding:0}
+.pl::after{content:"";border-left:12px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:10px}
+.word{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 12px;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit;text-align:center}
+.word b{font-size:24px;font-weight:500;line-height:1.25}
+.word span{color:var(--mut);font-size:14px}
+.word small.tag{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:6px;margin-top:2px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.rule{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.eq{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+.eq span{border-radius:10px;padding:5px 12px;font-size:19px;background:var(--soft);border:1px solid var(--line)}
+.eq span.k{border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--rb) border-box}
+.eq em{font-style:normal;color:var(--mut);font-size:14px}
+.rule p{margin:0;color:var(--mut);font-size:15px}
+.rule button{margin-top:12px;background:#fff;border:1px solid var(--line);color:var(--ink);padding:6px 14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mut);background:#fff}
+td b{font-weight:600}
+td button{min-height:36px;padding:2px 10px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px}
+.m{display:inline-block;border-radius:999px;padding:1px 9px;font-size:13px;border:1px solid var(--line);white-space:nowrap}
+.m.ex{border-color:#6ad58a;background:#f0fbf3}.m.cl{border-color:#ffd84d;background:#fffbea}.m.no{border-color:#ff6b6b;background:#fff3f3}
+@media(max-width:640px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;color:var(--mut);font-size:13px}.stack td:empty{display:none}}
+.vmap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}
+.vc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:4px;text-align:left;font:inherit;color:var(--ink)}
+.vc b{font-size:30px;font-weight:500;line-height:1.1}
+.vc span{font-size:14px;color:var(--mut)}
+.mouth{display:block;width:100%;max-width:520px;height:auto;margin:0 0 20px}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.q{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}
+.q .top2{display:flex;align-items:center;gap:12px;font-weight:500}
+#score{font-size:18px;font-weight:600;margin:18px 0 0}
+.path{display:grid;gap:8px}
+.unit{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.unit b{font-weight:500}
+.unit .tr{height:32px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;position:relative}
+.unit .tr i{position:absolute;inset:0 auto 0 0;background:#efedf4}
+.unit .tr span{position:relative;display:block;padding:5px 10px;font-size:14px}
+.unit.now .tr i{background:var(--rb);opacity:.45}
+@media(max-width:600px){.unit{grid-template-columns:minmax(0,1fr)}}
+footer{color:var(--mut);font-size:14px}
+.lnk{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}.lnk b{border-bottom:1px dotted currentColor}
+</style>
+</head>
+<body><a href="/" style="display:inline-block;margin:12px 16px 0;font:13px/1.4 Inter,system-ui,sans-serif;color:#6b5a55;text-decoration:none">&larr; justinalydia.com</a>
+<header class="top band">
+ <div class="wrap">
+  <div>
+   <details class="lmenu" id="lmenu"><summary>All lessons</summary><ol id="lmlist"></ol></details>
+   <p class="eyebrow" id="eyebrow"></p>
+   <h1 id="h1"></h1>
+   <p class="lead" id="lead"></p>
+   <p>Press start and follow the voice. Say every line out loud in the pauses. About 15 minutes.</p>
+   <p class="rs" id="rskey" style="margin-top:14px">The small purple line shows how to say it with Polish letters. See lesson 0 for the key.</p>
+  </div>
+  <div class="player" id="player">
+   <p id="sec"><span id="secname">Ready when you are</span><span id="partno"></span></p>
+   <div class="stage" aria-live="polite">
+    <div id="hz"></div>
+    <p id="en"></p>
+    <p id="cue"></p>
+    <div id="opts"></div>
+   </div>
+   <div class="bar"><i id="fill"></i></div>
+   <div class="meta"><span id="clock">0:00</span><span id="steps">about 15 min</span></div>
+   <div class="ctl">
+    <button id="back" type="button">Back</button>
+    <button id="play" class="main" type="button">Start lesson</button>
+    <button id="next" type="button">Skip</button>
+   </div>
+   <div class="speed"><label for="rate">Speed</label><input type="range" id="rate" min="0.5" max="1.2" step="0.05" value="0.85"><output id="ratev">0.85×</output></div>
+   <div class="row2"><button id="dlg2" type="button"></button></div>
+   <details class="set">
+    <summary>Voices and pauses</summary>
+    <div class="grid2">
+     <div class="vrow"><label for="zv">Catalan voice<select id="zv"></select></label><button id="zt" type="button">Test</button></div>
+     <div class="vrow"><label for="ev">English voice<select id="ev"></select></label><button id="et" type="button">Test</button></div>
+     <label for="enmode">English in the lesson<select id="enmode"><option value="on">Spoken</option><option value="off">On screen only</option></select></label>
+     <label for="gap">Pause to repeat<select id="gap"><option value="1.1">Short</option><option value="1.6" selected>Medium</option><option value="2.3">Long</option></select></label>
+     <label for="rsmode">Polish-style sound line<select id="rsmode"><option value="on">Show</option><option value="off">Hide</option></select></label>
+    </div>
+    <p class="note" id="warn" hidden>This device has no Catalan voice yet, so another voice may read the Catalan badly. See the note below.</p>
+    <p class="note">The voices come from your phone or computer. On an iPhone, open Settings, Accessibility, Spoken Content, Voices, then Catalan, and download a Catalan voice (an Enhanced one if offered). Under English, download a male voice marked Enhanced or Premium. Then pick them here.</p>
+    <button id="reset" type="button" style="margin-top:12px">Start over from the beginning</button>
+   </details>
+  </div>
+ </div>
+</header>
+<nav class="chips scroll" aria-label="Sections" id="nav"></nav>
+<main id="main"></main>
+<footer class="band"><div class="wrap"><div class="pn" id="pn"></div><div id="foot"></div></div></footer>
+<script id="data" type="application/json">{"kind": "lesson", "key": "cat-l3", "n": 3, "title": "Catalan 3: Your work", "eyebrow": "Daily Catalan, lesson 3: Your work", "h1": "Treballo amb persones.", "lead": "I work with people. Say what you do now and what you did before, in 6 short lines.", "foot": "Lesson 3. Your place in the lesson and your settings stay on this device only.", "testCa": "Treballo amb persones. Escolto el cos.", "narr": {"welcome": "Welcome to lesson three. Today you talk about your work, in Catalan. Listen first, then repeat every line out loud.", "done": "That's the end of lesson three. You can now say what you do in Catalan. Tomorrow, your languages.", "test": "Quick test. Listen, then tap what it means."}, "story": [{"c": "Soc coach.", "tts": "Soc coutx.", "r": "SOK KOUCZ", "e": "I'm a coach."}, {"c": "Treballo amb persones.", "r": "trə-BA-lju əm pər-SÓ-nəs", "e": "I work with people."}, {"c": "Escolto el cos.", "r": "əs-KÓL-tu əl KOS", "e": "I listen to the body."}, {"c": "Facilito grups.", "r": "fə-si-LI-tu GRUPS", "e": "I facilitate groups."}, {"c": "Abans era enginyera.", "r": "ə-BANZ E-rə ən-żi-ŃÉ-rə", "e": "I used to be an engineer."}, {"c": "Ara ajudo la gent.", "r": "A-rə ə-ŻU-du lə ŻÉN", "e": "Now I help people."}], "words": [{"c": "treballo", "r": "trə-BA-lju", "e": "I work", "note": "From treballar, to work."}, {"c": "amb", "r": "əm", "e": "with", "note": "The b is silent."}, {"c": "escolto", "r": "əs-KÓL-tu", "e": "I listen to", "note": "From escoltar, to listen to."}, {"c": "el cos", "r": "əl KOS", "e": "the body"}, {"c": "abans", "r": "ə-BANS", "e": "before"}, {"c": "era", "r": "E-rə", "e": "I was, I used to be", "note": "Learn it as a whole word for now."}, {"c": "enginyera", "r": "ən-żi-ŃÉ-rə", "e": "engineer", "note": "For a woman; a man is enginyer."}, {"c": "ajudo", "r": "ə-ŻU-du", "e": "I help", "note": "From ajudar, to help."}, {"c": "la gent", "r": "lə ŻÉN", "e": "people", "note": "It means people in general but is singular, like Spanish la gente."}], "quick": [{"c": "persones", "r": "pər-SÓ-nəs", "e": "people", "like": "Spanish personas, Italian persone, French personnes"}, {"c": "facilito", "r": "fə-si-LI-tu", "e": "I facilitate", "like": "Spanish facilito, French je facilite"}, {"c": "grups", "r": "GRUPS", "e": "groups", "like": "Spanish grupos, French groupes"}, {"c": "el treball", "r": "əl trə-BALJ", "e": "work, job", "like": "Spanish trabajo, French travail"}, {"c": "la sessió", "r": "lə sə-si-Ó", "e": "the session", "like": "Spanish sesión, Italian sessione"}, {"c": "el client", "r": "əl kli-ÉN", "e": "the client", "like": "Spanish cliente, French client"}, {"c": "el projecte", "r": "əl pru-ŻEK-tə", "e": "the project", "like": "Spanish proyecto, French projet"}, {"c": "l'empresa", "r": "ləm-PRÉ-zə", "e": "the company", "like": "Spanish empresa, Italian impresa"}, {"c": "la reunió", "r": "lə rrə-u-ni-Ó", "e": "the meeting", "like": "Spanish reunión, Italian riunione, French réunion"}, {"c": "l'equip", "r": "lə-KIP", "e": "the team", "like": "Spanish equipo, French équipe"}, {"c": "la pregunta", "r": "lə prə-GUN-tə", "e": "the question", "like": "Spanish pregunta"}], "alone": [{"c": "treballo", "base": "treballar, to work", "es": "trabajo", "it": "lavoro", "pt": "trabalho"}, {"c": "amb", "base": "amb", "es": "con", "it": "con", "pt": "com", "n": "Unlike all three"}, {"c": "escolto", "base": "escoltar, to listen to", "es": "escucho", "it": "ascolto", "pt": "escuto", "n": "No word for to after it"}, {"c": "cos", "base": "cos", "es": "cuerpo", "it": "corpo", "pt": "corpo"}, {"c": "abans", "base": "abans", "es": "antes", "it": "prima", "pt": "antes"}, {"c": "era", "base": "ser, to be", "es": "era", "it": "ero", "pt": "era"}, {"c": "enginyera", "base": "enginyer, enginyera", "es": "ingeniera", "it": "ingegnera", "pt": "engenheira"}, {"c": "ajudo", "base": "ajudar, to help", "es": "ayudo", "it": "aiuto", "pt": "ajudo"}, {"c": "gent", "base": "gent", "es": "gente", "it": "gente", "pt": "gente", "n": "Ends in a silent t"}], "gTitle": "I do: -ar verbs end in -o", "gSub": "Most Catalan verbs end in -ar. To say I do it, drop -ar and add -o, just as in Spanish.", "grammar": [{"h": "Drop -ar, add -o", "eq": [["treballar", 0], ["→", "op"], ["treballo", 1]], "p": "treballar means to work, and treballo means I work. You don't need a separate word for I.", "say": "treballar. treballo.", "show": {"c": "treballar → treballo", "r": "trə-bə-LJA → trə-BA-lju"}, "cap": "-ar → -o = I do", "narr": [["en", "One grammar idea today. This verb means to work."], ["ca", "treballar", 0.7], ["en", "Change the ending, and now it means I work."], ["ca", "treballo", 0.7], ["gap", 1.4], ["en", "To speak."], ["ca", "parlar", 0.7], ["en", "I speak."], ["ca", "parlo", 0.7], ["gap", 1.4]]}, {"h": "The -o sounds like u", "eq": [["parlo", 1]], "p": "At the end of a word, an unstressed o sounds like u: PAR-lu, not PAR-lo.", "say": "parlo. escolto. ajudo.", "show": {"c": "parlo, escolto, ajudo", "r": "PAR-lu, əs-KÓL-tu, ə-ŻU-du"}, "cap": "final o = u", "narr": [["en", "Listen to the end of each word. It sounds like the oo in food."], ["ca", "parlo", 0.7], ["ca", "escolto", 0.7], ["ca", "ajudo", 0.7], ["gap", 1.6]]}, {"h": "Bonus: no word for a before a job", "eq": [["Soc", 0], ["coach", 1]], "p": "Say soc coach and era enginyera, with nothing between, as in Spanish soy ingeniera.", "say": "Soc coutx. Era enginyera.", "show": {"c": "Era enginyera.", "r": "E-rə ən-żi-ŃÉ-rə"}, "cap": "no a before a job", "narr": [["en", "A bonus. Before a job, Catalan uses nothing in between. I'm a coach."], ["ca", "Soc coutx.", 0.75], ["en", "I used to be an engineer."], ["ca", "Era enginyera.", 0.75], ["gap", 1.6]]}], "quiz": [{"z": "Escolto el cos.", "a": "I listen to the body.", "o": ["I listen to the body.", "I talk to the body.", "I help the body."]}, {"z": "amb", "a": "with", "o": ["with", "before", "now"]}, {"z": "Abans era enginyera.", "a": "I used to be an engineer.", "o": ["I used to be an engineer.", "Now I'm an engineer.", "I work with engineers."]}, {"z": "abans", "a": "before", "o": ["before", "now", "with"]}, {"z": "la reunió", "a": "the meeting", "o": ["the meeting", "the company", "the question"]}], "sayit": [1, 3, 5], "num": 3, "lessons": [[0, "Sounds", "index.html"], [1, "Hello, I'm JJ", "lesson-1.html"], [2, "Where you live", "lesson-2.html"], [3, "Your work", "lesson-3.html"], [4, "Your languages", "lesson-4.html"], [5, "Your day", "lesson-5.html"], [6, "How you feel", "lesson-6.html"], [7, "A day in Hawaii", "lesson-7.html"], [8, "What you have", "lesson-8.html"], [9, "Numbers to 100", "lesson-9.html"], [10, "Your week", "lesson-10.html"], [11, "Telling the time", "lesson-11.html"], [12, "Months and dates", "lesson-12.html"], [13, "Your apartment", "lesson-13.html"], [14, "Your neighborhood", "lesson-14.html"], [15, "Near and far", "lesson-15.html"], [16, "Describing your home", "lesson-16.html"], [17, "Barcelona and San Francisco", "lesson-17.html"], [18, "Waking up", "lesson-18.html"], [19, "A Catalan friend", "lesson-19.html"], [20, "Your whole day", "lesson-20.html"]], "units": [["Me and my life", "name, country, home, work, languages, feelings", 1, 7, 140], ["Numbers and time", "counting, days, hours, dates", 8, 12, 240], ["Barcelona and home", "the city, the apartment, rooms, places", 13, 17, 340], ["My day", "routine verbs, waking, working", 18, 22, 440], ["Food and cafés", "ordering, the market, cooking", 23, 27, 540], ["Body and feelings", "sensations, breath, emotions", 28, 32, 640], ["Getting around", "travel, transport, directions", 33, 37, 740], ["Ocean and weather", "sea, beach, sun, rain", 38, 42, 840], ["People", "family, friends, meeting someone", 43, 47, 940], ["My work", "sessions, groups, questions, listening", 48, 52, 1000]], "pathNote": "Lessons 1 to 7 are about you, so most words are ones you'll actually say. From lesson 2, words you can guess from Spanish, Italian or French come in a quick block, so you learn about 20 a day. From lesson 8, each lesson starts with a short review of older words.", "pathTitle": "About 52 lessons to 1,000 words", "unit": 0, "intro": "20 new words, 11 of them quick look-alikes, one grammar idea, a story to learn by heart"}</script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const D=JSON.parse($('data').textContent);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KEY=D.key;
+document.title=D.title;
+{const L=D.lessons||[];
+ $('lmlist').innerHTML=L.map(([k,t,u])=>k===D.num?`<li class="now"><span aria-current="page"><b>${k}</b>${esc(t)}</span></li>`:`<li><a href="${esc(u)}"><b>${k}</b>${esc(t)}</a></li>`).join('');
+ const ix=L.findIndex(r=>r[0]===D.num),pv=L[ix-1],nx=L[ix+1];
+ $('pn').innerHTML=(pv?`<a href="${esc(pv[2])}">Previous: ${pv[0]}. ${esc(pv[1])}</a>`:'<span></span>')+(nx?`<a href="${esc(nx[2])}">Next: ${nx[0]}. ${esc(nx[1])}</a>`:'');}
+$('eyebrow').textContent=D.eyebrow;$('h1').textContent=D.h1;$('lead').textContent=D.lead;$('foot').textContent=D.foot;
+$('en').textContent=D.intro;
+const isS=D.kind==='sounds';
+if(isS)$('rskey').hidden=true;
+const T=l=>l.tts||l.c;
+const playLbl=isS?'Play all example words':'Play story, Catalan only';
+$('dlg2').textContent=playLbl;
+
+/* settings */
+const S={rate:'0.85',gap:'1.6',zv:'',ev:'',enmode:'on',rsmode:'on'};
+try{Object.assign(S,JSON.parse(localStorage.getItem('cat-set')||'{}'))}catch(e){}
+const saveS=()=>{try{localStorage.setItem('cat-set',JSON.stringify(S))}catch(e){}};
+const rv=()=>{$('ratev').textContent=(+S.rate).toFixed(2).replace(/0$/,'')+'×'};
+const rsApply=()=>document.body.classList.toggle('nors',S.rsmode==='off');
+['rate','gap','enmode','rsmode'].forEach(k=>{$(k).value=S[k];$(k).oninput=$(k).onchange=()=>{S[k]=$(k).value;saveS();if(k==='rate')rv();if(k==='rsmode')rsApply()}});rv();rsApply();
+const syn=window.speechSynthesis;
+let VS=[];
+const BAD=/albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|novelty/i;
+const vscore=(v,male)=>(BAD.test(v.name)?-20:0)+(/enhanced|premium|natural|neural|online/i.test(v.name)?6:0)+(male.test(v.name)?4:0)+(/google/i.test(v.name)?2:0)+(/en-(US|GB)/i.test(v.lang)?1:0);
+function voices(){
+ if(!syn)return;
+ VS=syn.getVoices();
+ const ca=VS.filter(v=>/^ca([-_]|$)/i.test(v.lang));
+ const en=VS.filter(v=>/^en/i.test(v.lang));
+ $('warn').hidden=!VS.length||ca.length>0;
+ const fill=(sel,list,key,want)=>{
+  if(!list.length){sel.innerHTML='<option value="">Default</option>';S[key]='';return}
+  list=[...list].sort((a,b)=>vscore(b,want)-vscore(a,want));
+  const def=list.find(v=>v.name===S[key])||list[0];
+  sel.innerHTML=list.map(v=>`<option${v===def?' selected':''}>${esc(v.name)}</option>`).join('');
+  S[key]=def.name;
+ };
+ fill($('zv'),ca,'zv',/jordi|pau|enric|arnau|male/i);
+ fill($('ev'),en,'ev',/daniel|arthur|aaron|evan|nathan|tom\b|oliver|gordon|lee\b|rishi|alex\b|guy|andrew|brian|christopher|davis|eric|ryan|roger|steffan|uk english male|male/i);
+}
+if(syn){voices();syn.onvoiceschanged=voices}
+$('zv').onchange=()=>{S.zv=$('zv').value;saveS()};
+$('ev').onchange=()=>{S.ev=$('ev').value;saveS()};
+$('zt').onclick=()=>{stopAll();say(D.testCa,'ca',+S.rate)};
+$('et').onclick=()=>{stopAll();say('Hello. This is how the English voice sounds.','en',.95)};
+
+const keep=[];
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function say(text,lang,rate){return new Promise(res=>{
+ if(!syn){setTimeout(()=>res(1),700);return}
+ const u=new SpeechSynthesisUtterance(text);
+ u.lang=lang==='ca'?'ca-ES':'en-US';
+ const v=VS.find(x=>x.name===(lang==='ca'?S.zv:S.ev));if(v)u.voice=v;
+ u.rate=Math.max(.4,Math.min(1.4,rate));
+ const t0=performance.now(),est=text.split(/\s+/).length*.5/u.rate+2;
+ let done=false;const fin=()=>{if(done)return;done=true;clearTimeout(to);res(Math.max(.6,(performance.now()-t0)/1000))};
+ const to=setTimeout(fin,est*2000);u.onend=fin;u.onerror=fin;
+ keep.push(u);if(keep.length>30)keep.shift();
+ syn.speak(u);
+})}
+
+/* display: x is {c,r} or an array of them */
+const disp=x=>{
+ if(!x)return '';
+ if(Array.isArray(x))return `<div class="ca long">${x.map(l=>`<span><b>${esc(l.c)}</b><small>${esc(l.r||'')}</small></span>`).join('')}</div>`;
+ return `<div class="ca"><b>${esc(x.c)}</b><small>${esc(x.r||'')}</small></div>`;
+};
+
+/* build steps */
+const steps=[];
+const P=(s,tk,en,cue,d)=>steps.push({s,tk,en,cue,d});
+const N=D.narr;
+let PLAYLIST=[];
+if(isS){
+ P('Welcome',{c:'Hola!',r:'O-lə'},D.h1,'',[['en',N.welcome]]);
+ D.groups.forEach(g=>{
+  P(g.name,null,g.title,'',[['en',g.intro]]);
+  g.items.forEach(it=>{
+   const show={c:it.c,r:it.r};
+   if(it.pair){
+    P(g.name,[{c:it.pair[0].c,r:it.pair[0].r},{c:it.pair[1].c,r:it.pair[1].r}],it.e,'',[['en',it.say],['ca',it.pair[0].c,.7],['wait',.5],['ca',it.pair[1].c,.7],['gap',1.2],['ca',it.pair[0].c],['wait',.5],['ca',it.pair[1].c],['gap',1.2]]);
+   }else{
+    P(g.name,show,it.e,'',[['en',it.say],['ca',it.c,.7],['gap',1.4],['ca',it.c],['gap',1.2]]);
+   }
+   PLAYLIST.push(...(it.pair?it.pair:[{c:it.c,r:it.r}]));
+  });
+ });
+}else{
+ const L=D.story,W=D.words;
+ P('Welcome',L[0],D.h1,'',[['en',N.welcome]]);
+ const R=D.review||[];
+ if(R.length){P('Review',null,R.length+' words from earlier lessons','',[['en',N.review]]);
+  R.forEach(w=>P('Review',w,'','What does it mean?',[['ca',T(w)],['wait',2.5],['show',w.e],['en',w.e],['wait',.3]]));}
+ P('Listen',null,'Just listen to the whole story.','',[['en','First, just listen to the whole story.']]);
+ L.forEach(l=>P('Listen',l,l.e,'',[['ca',T(l)],['wait',.5],['en',l.e],['wait',.4]]));
+ P('Words',null,W.length+' new words','',[['en',"Now the new words. You'll hear the meaning, then the word slowly and at normal speed. Repeat it each time."]]);
+ W.forEach(w=>P('Words',w,w.e,'',[['en',w.e],['ca',T(w),.75],['gap',1.4],['ca',T(w)],['gap',1.2]]));
+ P('Words',null,'Again. What does it mean?','',[['en','Again, a little faster. Hear the word, say what it means, then check.']]);
+ W.forEach(w=>P('Words',w,'','What does it mean?',[['ca',T(w)],['wait',2.5],['show',w.e],['en',w.e],['wait',.3]]));
+ const Q=D.quick||[];
+ if(Q.length){P('Quick words',null,Q.length+' quick words','',[['en',N.quick||"Now some quick words. You'll recognize most of them from Spanish, Italian or French. Hear the word, then the meaning, and say the word once."]]);
+  Q.forEach(w=>P('Quick words',w,w.e,'',[['ca',T(w),.85],['en',w.e],['gap',1.1]]));}
+ D.grammar.forEach(g=>P('Grammar',g.show,g.cap,'',g.narr));
+ P('Repeat',null,'Line by line. Repeat after me.','',[['en','Now the story, line by line. Repeat right after me. Slowly, then at normal speed.']]);
+ L.forEach(l=>P('Repeat',l,l.e,'',[['en',l.e],['ca',T(l),.7],['gap',1.3],['ca',T(l)],['gap',1.2]]));
+ P('Memorize',null,'Build the story from memory','',[['en','Now we build it up. Each time I add one line. Listen, then say all of it on your own in the pause.']]);
+ for(let k=2;k<=L.length;k++){const part=L.slice(0,k);P('Memorize',part,'Lines 1 to '+k,'',[['ca',part.map(T).join(' ')],['tk',null],['show',''],['gap',1.15,'Now you, from memory']])}
+ P('Recall',null,'English first, then you say it in Catalan','',[['en',"Next round. I'll say a line in English. Say it in Catalan before you hear it."]]);
+ L.forEach(l=>P('Recall',null,l.e,'Say it in Catalan',[['en',l.e],['wait',4],['tk',l],['ca',T(l)],['gap',1]]));
+ PLAYLIST=L;
+}
+P('Test',null,'Quick test','',[['en',N.test]]);
+D.quiz.forEach((q,n)=>P('Test',null,'','Tap the answer',[['ca',q.tts||q.z],['quiz',n]]));
+(D.sayit||[]).forEach(n=>{const l=D.story[n];P('Test',null,'Say it in Catalan: '+l.e,'Say it now',[['en','Say it in Catalan: '+l.e],['wait',4.5],['tk',l],['ca',T(l)],['gap',1]])});
+P('Done',isS?null:D.story,isS?'':'Your whole story','',isS?[['en',N.done]]:[['en','One last time, your whole story. Say it along with me.'],['ca',D.story.map(T).join(' '),.9],['wait',.6],['en',N.done]]);
+
+const secs=[...new Set(steps.map(s=>s.s))];
+const starts=secs.map(n=>steps.findIndex(s=>s.s===n));
+
+/* runner */
+let i=0,run=0,playing=false,secsUsed=0,tick=null,score=0,asked=0;
+try{const d=JSON.parse(localStorage.getItem(KEY)||'{}');i=Math.min(d.i||0,steps.length-1);secsUsed=d.t||0}catch(e){}
+const saveP=()=>{try{localStorage.setItem(KEY,JSON.stringify({i,t:secsUsed}))}catch(e){}};
+const H=window.claude?.hot;
+const mm=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+function progress(){
+ $('fill').style.width=(i/steps.length*100)+'%';
+ $('clock').textContent=mm(secsUsed);
+ const si=secs.indexOf(steps[Math.min(i,steps.length-1)].s);
+ $('partno').textContent='Part '+(si+1)+' of '+secs.length;
+ $('steps').textContent=i>=steps.length-1&&!playing&&i>0?'finished':'about 15 min';
+}
+function show(st){
+ $('secname').textContent=st.s;
+ $('hz').innerHTML=disp(st.tk);
+ $('en').textContent=st.en||'';
+ $('cue').textContent=st.cue||'';$('cue').className='';
+ $('opts').innerHTML='';
+}
+function quiz(n,my){return new Promise(res=>{
+ const q=D.quiz[n],o=[...q.o].sort(()=>Math.random()-.5);
+ $('opts').innerHTML=o.map(x=>`<button type="button" class="opt">${esc(x)}</button>`).join('');
+ $('opts').querySelectorAll('button').forEach(b=>b.onclick=async()=>{
+  if(my!==run)return;
+  const ok=b.textContent===q.a;asked++;if(ok)score++;
+  $('opts').querySelectorAll('button').forEach(x=>{x.disabled=true;if(x.textContent===q.a)x.classList.add('ok')});
+  if(!ok)b.classList.add('no');
+  $('cue').textContent=ok?'Right':'Answer: '+q.a;
+  if(S.enmode!=='off')await say(ok?'Right.':(q.spoken||'The answer is: '+q.a),'en',1);if(!ok&&isS)await say(q.a,'ca',+S.rate);await sleep(900);res();
+ });
+})}
+async function exec(n,my){
+ const st=steps[n];show(st);let last=1.5;
+ for(const a of st.d){
+  if(my!==run)return false;
+  const [k,x,y]=a;
+  if(k==='ca')last=await say(x,'ca',+S.rate*(y||1));
+  else if(k==='en'){if(S.enmode==='off')await sleep(1300);else await say(x,'en',.95)}
+  else if(k==='wait')await sleep(x*1000);
+  else if(k==='show')$('en').textContent=x;
+  else if(k==='tk')$('hz').innerHTML=disp(x);
+  else if(k==='quiz')await quiz(x,my);
+  else if(k==='gap'){if(my!==run)return false;$('cue').textContent=y||'Your turn, say it';$('cue').className='on';await sleep((last*(x||1)*+S.gap+.8)*1000);if(my===run){$('cue').textContent='';$('cue').className=''}}
+ }
+ return my===run;
+}
+async function loop(){
+ const my=++run;
+ while(playing&&i<steps.length){
+  const ok=await exec(i,my);if(!ok||my!==run)return;
+  if(i<steps.length-1)i++;else{playing=false;stopClock();$('play').textContent='Play again';if(asked)$('en').textContent='Test score: '+score+' of '+asked+'. See you tomorrow.';progress();saveP();return}
+  saveP();progress();
+ }
+}
+function startClock(){stopClock();tick=setInterval(()=>{secsUsed++;$('clock').textContent=mm(secsUsed);if(secsUsed%10===0)saveP()},1000)}
+function stopClock(){clearInterval(tick);tick=null}
+function pause(){playing=false;run++;if(syn)syn.cancel();stopClock();$('play').textContent=i>0?'Continue':'Start lesson';$('cue').className='';saveP()}
+let dlgOn=false;
+const dlgUI=on=>{dlgOn=on;document.querySelectorAll('.dlgb').forEach(b=>b.textContent=on?'Stop':playLbl);$('dlg2').textContent=on?'Stop':playLbl;if(!on)document.querySelectorAll('.line.cur').forEach(x=>x.classList.remove('cur'))};
+function stopAll(){if(playing)pause();else{run++;if(syn)syn.cancel()}dlgUI(false)}
+async function dialogue(){
+ if(dlgOn){stopAll();return}
+ stopAll();if(!syn)return;
+ const my=++run;dlgUI(true);
+ do{for(let n=0;n<PLAYLIST.length;n++){
+  if(my!==run)return;
+  document.querySelectorAll('.line').forEach((b,j)=>b.classList.toggle('cur',j===n));
+  show({s:isS?'Example words':'Story, Catalan only',tk:PLAYLIST[n],en:'',cue:''});$('partno').textContent=(n+1)+' of '+PLAYLIST.length;
+  await say(T(PLAYLIST[n]),'ca',+S.rate);if(my!==run)return;await sleep(450/+S.rate);
+ }await sleep(900)}while($('loop')?.checked&&my===run);
+ if(my===run){dlgUI(false);progress()}
+}
+$('dlg2').onclick=dialogue;
+function play(){
+ if(!syn){$('en').textContent='This browser has no speech voices. Try Safari or Chrome.';return}
+ if(i>=steps.length-1&&$('play').textContent==='Play again'){i=0;secsUsed=0;score=0;asked=0}
+ syn.cancel();playing=true;$('play').textContent='Pause';startClock();loop();
+}
+$('play').onclick=()=>{if(dlgOn)dlgUI(false);playing?pause():play()};
+const jump=d=>{
+ const cur=secs.indexOf(steps[i].s);let t=cur+d;
+ if(d<0&&i>starts[cur])t=cur;
+ t=Math.max(0,Math.min(secs.length-1,t));i=starts[t];
+ const was=playing;if(playing){run++;if(syn)syn.cancel()}
+ progress();show(steps[i]);saveP();if(was){playing=true;loop()}
+};
+$('back').onclick=()=>jump(-1);$('next').onclick=()=>jump(1);
+$('reset').onclick=()=>{pause();i=0;secsUsed=0;score=0;asked=0;saveP();progress();show(steps[0]);$('play').textContent='Start lesson'};
+H?.snapshot?.(()=>({i,t:secsUsed}));
+const boot=d=>{if(d&&typeof d.i==='number'){i=Math.min(d.i,steps.length-1);secsUsed=d.t||secsUsed}
+ progress();
+ if(i>0){show(steps[i]);$('play').textContent='Continue'}else{$('hz').innerHTML=disp(steps[0].tk)}};
+
+/* page sections */
+const hear=t=>{if(!syn)return;stopAll();say(t,'ca',+S.rate)};
+const sec=(id,title,sub,body)=>`<section id="${id}" class="band"><div class="wrap"><h2>${esc(title)}</h2>${sub?`<p class="sub2">${esc(sub)}</p>`:''}${body}</div></section>`;
+const hearBtn=c=>`<button type="button" data-say="${esc(c)}">Hear it</button>`;
+const ruleCard=g=>`<div class="rule"><h3>${esc(g.h)}</h3><div class="eq">${g.eq.map(x=>x[1]==='op'?`<em>${esc(x[0])}</em>`:`<span${x[1]?' class="k"':''}>${esc(x[0])}</span>`).join('')}</div><p>${esc(g.p)}</p>${g.say?hearBtn(g.say):''}</div>`;
+const MT={exact:['ex','same as Polish'],close:['cl','close to Polish'],no:['no','no Polish sound'],silent:['','not said']};
+const matchTag=m=>`<span class="m ${MT[m][0]}">${MT[m][1]}</span>`;
+let html='',nav=[];
+if(isS){
+ nav=[['vowels','Vowels'],['pairs','Weak vowels'],['stress','Stress'],['consonants','Polish map'],['cousins','Spanish traps'],['key','Sound line key'],['test','Test']];
+ html+=sec('vowels','Seven vowels when stressed',D.vowelsSub,
+  `<svg class="mouth" viewBox="0 0 520 220" role="img" aria-label="${esc(D.vowelChartLabel)}"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset=".5" stop-color="#6ad58a"/><stop offset="1" stop-color="#8f7cff"/></linearGradient></defs><path d="M40 20 L480 20 L380 200 L140 200 Z" fill="none" stroke="#eae8ee" stroke-width="2"/><text x="40" y="14" font-size="12" fill="#6b6875">front of mouth</text><text x="400" y="14" font-size="12" fill="#6b6875">back of mouth</text>${D.vowelChart.map(v=>`<g><circle cx="${v.x}" cy="${v.y}" r="${v.pl?17:20}" fill="${v.pl?'#fff':'#faf9ff'}" stroke="${v.pl?'#cfcbd8':'url(#g)'}" stroke-width="2" ${v.pl?'stroke-dasharray="3 3"':''}/><text x="${v.x}" y="${v.y+5}" text-anchor="middle" font-size="${v.pl?13:17}" fill="${v.pl?'#6b6875':'#1c1b22'}" font-family="Inter,sans-serif">${esc(v.t)}</text></g>`).join('')}</svg><p class="note" style="margin:-8px 0 20px">${esc(D.vowelChartNote)}</p><div class="vmap">${D.vowels.map(v=>`<button type="button" class="vc" data-say="${esc(v.ex)}"><b>${esc(v.l)}</b><span>${esc(v.pl)}</span>${matchTag(v.m)}<span>${esc(v.ex)} <span class="rs" style="display:inline">${esc(v.r)}</span>, ${esc(v.e)}</span></button>`).join('')}</div>`);
+ html+=sec('pairs','The weak vowels',D.pairsSub,`<div class="rules">${D.pairCards.map(ruleCard).join('')}</div>`);
+ html+=sec('stress','Stress and accent marks',D.stressSub,`<div class="rules">${D.stressCards.map(ruleCard).join('')}</div>`);
+ html+=sec('consonants','From Polish to Catalan',D.consSub,`<div class="scroll"><table class="stack"><thead><tr><th>Catalan spelling</th><th>Say it like Polish</th><th>Match</th><th>Example</th><th></th></tr></thead><tbody>${D.cons.map(c=>`<tr><td><b>${esc(c.sp)}</b></td><td>${esc(c.pl)}</td><td>${matchTag(c.m)}</td><td>${esc(c.ex)} <span class="rs" style="display:inline">${esc(c.r)}</span><br><span style="color:var(--mut)">${esc(c.e)}${c.n?'. '+esc(c.n):''}</span></td><td><button type="button" data-say="${esc(c.ex)}" aria-label="Hear ${esc(c.ex)}">▶</button></td></tr>`).join('')}</tbody></table></div>`);
+ html+=sec('cousins','Where your other languages trick you',D.cousinsSub,`<div class="scroll"><table class="stack"><thead><tr><th>Catalan</th><th>Catalan sound</th><th>Spanish</th><th>Help from Portuguese or Italian</th></tr></thead><tbody>${D.cousins.map(c=>`<tr><td><b>${esc(c.ca)}</b></td><td>${esc(c.snd)}</td><td>${esc(c.es)}</td><td>${esc(c.pi)}</td></tr>`).join('')}</tbody></table></div>`);
+ html+=sec('key','How to read the purple sound line',D.keySub,`<div class="rules">${D.keyCards.map(ruleCard).join('')}</div>`);
+}else{
+ nav=[['story','Story'],['words','Words'],...(D.quick&&D.quick.length?[['quick','Quick words']]:[]),['alone','Word by word'],['grammar','Grammar'],['test','Test'],...(D.review&&D.review.length?[['review','Review']]:[]),['path','Your path']];
+ html+=sec('story','Your story',`The ${D.story.length} lines you learn by heart today. Tap any line to hear it, or play the whole story in Catalan only.`,
+  `<div class="dl"><button class="go dlgb" type="button">${playLbl}</button><label class="chk" for="loop"><input type="checkbox" id="loop"> Repeat until I stop</label></div><div class="lines">${D.story.map((l,n)=>`<button type="button" class="line" data-say="${esc(T(l))}"><span class="pl" aria-hidden="true"></span><span><b>${esc(l.c)}</b><span class="rs">${esc(l.r)}</span><p>${esc(l.e)}</p></span></button>`).join('')}</div>`);
+ html+=sec('words',`${D.words.length} new words`,'Tap a card to hear it.',`<div class="words">${D.words.map(w=>`<button type="button" class="word" data-say="${esc(T(w))}"><b>${esc(w.c)}</b><span class="rs">${esc(w.r)}</span><span>${esc(w.e)}</span>${w.note?`<small class="tag">Note: ${esc(w.note)}</small>`:''}</button>`).join('')}</div>`);
+ if(D.quick&&D.quick.length)html+=sec('quick',`${D.quick.length} quick words`,'Words you can guess from Spanish, Italian or French. Tap one to hear it.',`<div class="scroll"><table class="stack"><thead><tr><th>Catalan</th><th>Sound</th><th>English</th><th>Looks like</th></tr></thead><tbody>${D.quick.map(w=>`<tr><td><button type="button" class="lnk" data-say="${esc(T(w))}"><b>${esc(w.c)}</b></button></td><td class="rs">${esc(w.r)}</td><td>${esc(w.e)}</td><td>${esc(w.like)}</td></tr>`).join('')}</tbody></table></div>`);
+ html+=sec('alone','Each word on its own',"Today's words outside the story: the dictionary form, and the same word in Spanish, Italian and Portuguese. A red dot marks a false friend.",
+  `<div class="scroll"><table class="stack"><thead><tr><th>Catalan</th><th>Dictionary form</th><th>Spanish</th><th>Italian</th><th>Portuguese</th><th>Watch out</th></tr></thead><tbody>${D.alone.map(a=>`<tr><td><b>${esc(a.c)}</b></td><td>${esc(a.base)}</td><td>${esc(a.es)}</td><td>${esc(a.it)}</td><td>${esc(a.pt)}</td><td>${a.ff?'<span style="color:var(--red)">●</span> ':''}${esc(a.n||'')}</td></tr>`).join('')}</tbody></table></div>`);
+ html+=sec('grammar','One idea: '+D.gTitle,D.gSub,`<div class="rules">${D.grammar.map(ruleCard).join('')}</div>`);
+}
+html+=sec('test','Quick test',isS?'Play each one and tap what you hear.':'Play each one and tap what it means. The guided lesson asks these too, plus three to say out loud.',`<div class="qs" id="qs">${D.quiz.map((q,n)=>`<div class="q" data-n="${n}"><div class="top2"><button type="button" class="pl" aria-label="Play question ${n+1}"></button>Question ${n+1}</div>${[...q.o].sort(()=>Math.random()-.5).map(x=>`<button type="button" class="opt">${esc(x)}</button>`).join('')}</div>`).join('')}</div><p id="score"></p>`);
+if(!isS&&D.review&&D.review.length)html+=sec('review','Review: words from earlier lessons','The guided lesson starts with these. Tap one to hear it.',`<div class="scroll"><table class="stack"><thead><tr><th>Catalan</th><th>Sound</th><th>English</th><th>From lesson</th></tr></thead><tbody>${D.review.map(w=>`<tr><td><button type="button" class="lnk" data-say="${esc(T(w))}"><b>${esc(w.c)}</b></button></td><td class="rs">${esc(w.r)}</td><td>${esc(w.e)}</td><td>${w.from}</td></tr>`).join('')}</tbody></table></div>`);
+if(!isS)html+=sec('path',D.pathTitle||'Your path','Each unit mixes standard beginner words with words from your own life. '+D.pathNote,`<div class="path">${D.units.map((u,n)=>`<div class="unit${n===D.unit?' now':''}"><b>${n+1}. ${esc(u[0])}</b><div class="tr"><i style="width:${Math.round(u[4]/D.units[D.units.length-1][4]*100)}%"></i><span>Lessons ${u[2]} to ${u[3]}: ${esc(u[1])}, about ${u[4].toLocaleString('en-US')} words in all</span></div></div>`).join('')}</div>`);
+$('main').innerHTML=html;
+$('nav').innerHTML=nav.map(([h,t])=>`<a href="#${h}">${esc(t)}</a>`).join('');
+document.querySelectorAll('.dlgb').forEach(b=>b.onclick=dialogue);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)hear(b.dataset.say)});
+let ts=0,ta=0;
+$('qs').onclick=e=>{
+ const box=e.target.closest('.q');if(!box)return;const q=D.quiz[+box.dataset.n];
+ if(e.target.classList.contains('pl')){hear(q.tts||q.z);return}
+ const b=e.target.closest('.opt');if(!b||box.dataset.done)return;
+ box.dataset.done=1;ta++;const ok=b.textContent===q.a;if(ok)ts++;
+ box.querySelectorAll('.opt').forEach(x=>{if(x.textContent===q.a)x.classList.add('ok')});if(!ok)b.classList.add('no');
+ $('score').textContent=ts+' of '+ta+' right';
+};
+boot({});if(H?.ready)H.ready(d=>{if(d&&typeof d.i==='number')boot(d)});
+}
+</script>
+</body>
+</html>
