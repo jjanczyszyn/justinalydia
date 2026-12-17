@@ -1,0 +1,12 @@
+{
+  "Comment": "JJ sites baseline security headers (no CSP or frame rules: those differ per site)",
+  "SecurityHeadersConfig": {
+    "StrictTransportSecurity": {"Override": true, "AccessControlMaxAgeSec": 31536000, "IncludeSubdomains": false, "Preload": false},
+    "ContentTypeOptions": {"Override": true},
+    "ReferrerPolicy": {"Override": false, "ReferrerPolicy": "strict-origin-when-cross-origin"}
+  },
+  "CustomHeadersConfig": {"Quantity": 2, "Items": [
+    {"Header": "Permissions-Policy", "Value": "camera=(self), microphone=(self), geolocation=(self), payment=(), usb=()", "Override": false},
+    {"Header": "X-Robots-Tag", "Value": "noai, noimageai", "Override": false}
+  ]}
+}
