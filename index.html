@@ -202,24 +202,22 @@
 
   .learning {
     text-align: center;
-    padding: 56px 28px 8px;
-    max-width: 600px;
-    margin: 0 auto;
+    padding: 56px 28px 0;
   }
-  .learning p { margin: 0 0 1.4em; }
-  .learning p.lead {
+  .learning-link {
+    display: inline-block;
     font-family: 'Cormorant Garamond', Georgia, serif;
-    font-style: italic;
     font-size: clamp(20px, 2.6vw, 24px);
+    color: var(--ink);
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    padding: 10px 28px;
+    transition: color 0.25s ease, border-color 0.25s ease;
   }
-  .learning a.more {
-    white-space: nowrap;
+  .learning-link:hover {
     color: var(--accent);
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: 1px;
-    transition: border-color 0.25s ease;
+    border-color: var(--accent);
   }
-  .learning a.more:hover { border-color: var(--accent); }
 
   .contact {
     text-align: center;
@@ -333,12 +331,8 @@
     </ul>
   </section>
 
-  <section class="learning" aria-labelledby="learning-label">
-    <p class="label" id="learning-label">What I'm learning</p>
-    <p class="lead">Right now I'm a beginner three times over, and I love it.</p>
-    <p>Barcelona is one of my homes, and most of my neighbors there speak Catalan. I'm learning it so I can meet them in their mother tongue. <a class="more" href="/learning/catalan/">Catalan lessons →</a></p>
-    <p>Mandarin pulls me the other way: a language nothing like the ones I already speak, with grammar so different and so simple. I'm drawn to Chinese culture, to the way it holds community and health at its center, and I want to know it more deeply. <a class="more" href="/learning/mandarin/">Mandarin lessons →</a></p>
-    <p>And I'm learning to fly. Danny gave me a drone for my birthday, and it's been pure joy ever since. When knee surgery kept me in bed, I flew a simulator every day. Since then I've filmed a friend's forest festival wedding and surfers in the water, friends and strangers alike. In January I take my FAA Part 107 exam, so I can be hired for shoots and work toward permission to fly over people. Along the way I'm learning video editing and building my own Claude skills for it. There's magic in catching a moment or the beauty of a place, and this is how I want to express it.</p>
+  <section class="learning">
+    <a class="learning-link" href="/learning/">What I'm learning →</a>
   </section>
 
   <section class="contact">
