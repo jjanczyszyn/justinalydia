@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- GA opt-out: visit ?ga_optout=1 to disable analytics in this browser, ?ga_optout=0 to re-enable -->
+<script>
+  (function () {
+    var KEY = 'ga_optout', ID = 'G-N5LR2M7DXX';
+    try {
+      var p = new URLSearchParams(location.search);
+      if (p.has(KEY)) {
+        if (p.get(KEY) === '0') localStorage.removeItem(KEY);
+        else localStorage.setItem(KEY, '1');
+      }
+      if (localStorage.getItem(KEY) === '1') window['ga-disable-' + ID] = true;
+    } catch (e) {}
+  })();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N5LR2M7DXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+    wait_for_update: 500,
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+  });
+  var __gc = localStorage.getItem('ga_consent');
+  if (__gc === 'granted' || __gc === 'denied') gtag('consent', 'update', { ad_storage: __gc, ad_user_data: __gc, ad_personalization: __gc, analytics_storage: __gc });
+  gtag('config', 'G-N5LR2M7DXX');
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noai, noimageai" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<title>What I'm learning · Justina Lydia</title>
+<meta name="description" content="What Justina Lydia is learning right now: Catalan, Mandarin, and flying drones, and why." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1414;
+    --paper: #faf6f1;
+    --muted: #6b5a55;
+    --rule: rgba(26, 20, 20, 0.12);
+    --accent: #c2543a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 300;
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  .home {
+    display: block;
+    text-align: center;
+    padding: 28px 28px 0;
+    font-size: 12px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: color 0.25s ease;
+  }
+  .home:hover { color: var(--accent); }
+  .intro { text-align: center; padding: 64px 28px 8px; }
+  .name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 300;
+    font-size: clamp(40px, 7vw, 60px);
+    margin: 0 0 18px;
+    line-height: 1.05;
+  }
+  .tagline {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--muted);
+    font-size: clamp(18px, 2.4vw, 22px);
+    max-width: 560px;
+    margin: 0 auto;
+  }
+  .rule {
+    width: 40px; height: 1px; background: var(--ink); opacity: 0.4;
+    margin: 36px auto; border: 0;
+  }
+  .topic {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 28px 48px;
+    text-align: center;
+  }
+  .label {
+    font-size: 12px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 18px;
+  }
+  .topic p { margin: 0 0 1.2em; }
+  .more {
+    display: inline-block;
+    color: var(--accent);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 1px;
+    transition: border-color 0.25s ease;
+  }
+  .more:hover { border-color: var(--accent); }
+  footer {
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 48px 0 36px;
+  }
+</style>
+</head>
+<body>
+
+<a class="home" href="/">← Justina Lydia</a>
+
+<main>
+  <section class="intro">
+    <h1 class="name">What I'm learning</h1>
+    <p class="tagline">Right now I'm a beginner three times over, and I love it.</p>
+  </section>
+
+  <hr class="rule" />
+
+  <section class="topic" aria-labelledby="catalan">
+    <p class="label" id="catalan">Catalan</p>
+    <p>Barcelona is one of my homes, and most of my neighbors there speak Catalan. I'm learning it so I can meet them in their mother tongue.</p>
+    <a class="more" href="/learning/catalan/">Catalan lessons →</a>
+  </section>
+
+  <section class="topic" aria-labelledby="mandarin">
+    <p class="label" id="mandarin">Mandarin</p>
+    <p>Mandarin pulls me the other way: a language nothing like the ones I already speak, with grammar so different and so simple. I'm drawn to Chinese culture, to the way it holds community and health at its center, and I want to know it more deeply.</p>
+    <a class="more" href="/learning/mandarin/">Mandarin lessons →</a>
+  </section>
+
+  <section class="topic" aria-labelledby="flying">
+    <p class="label" id="flying">Flying</p>
+    <p>And I'm learning to fly. Danny gave me a drone for my birthday, and it's been pure joy ever since. When knee surgery kept me in bed, I flew a simulator every day. Since then I've filmed a friend's forest festival wedding and surfers in the water, friends and strangers alike.</p>
+    <p>In January I take my FAA Part 107 exam, so I can be hired for shoots and work toward permission to fly over people. Along the way I'm learning video editing and building my own Claude skills for it. There's magic in catching a moment or the beauty of a place, and this is how I want to express it.</p>
+  </section>
+</main>
+
+<footer>© Justina Lydia</footer>
+
+<script>
+  // EU cookie consent banner (GA4 Consent Mode). Shown until the visitor chooses.
+  (function () {
+    if (localStorage.getItem('ga_consent')) return;
+    function choose(v) {
+      try { localStorage.setItem('ga_consent', v); } catch (e) {}
+      if (typeof gtag === 'function') gtag('consent', 'update', { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
+      var el = document.getElementById('ga-consent'); if (el) el.remove();
+    }
+    function show() {
+      if (document.getElementById('ga-consent')) return;
+      var bar = document.createElement('div');
+      bar.id = 'ga-consent';
+      bar.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.5 system-ui,-apple-system,sans-serif;padding:14px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center';
+      bar.innerHTML = '<span style="max-width:620px">This site uses cookies for analytics. You can accept or decline \u2014 declining keeps your visit cookieless.</span>';
+      var ok = document.createElement('button');
+      ok.textContent = 'Accept';
+      ok.style.cssText = 'cursor:pointer;border:0;border-radius:6px;padding:9px 20px;font:inherit;font-weight:600;background:#fff;color:#111';
+      var no = document.createElement('button');
+      no.textContent = 'Decline';
+      no.style.cssText = 'cursor:pointer;border:1px solid rgba(255,255,255,.45);border-radius:6px;padding:9px 20px;font:inherit;background:transparent;color:#fff';
+      ok.onclick = function () { choose('granted'); };
+      no.onclick = function () { choose('denied'); };
+      bar.appendChild(ok); bar.appendChild(no);
+      (document.body || document.documentElement).appendChild(bar);
+    }
+    if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+  })();
+</script>
+</body>
+</html>

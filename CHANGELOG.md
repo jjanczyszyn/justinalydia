@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Move "What I'm learning" to its own page at /learning/, and replace the homepage section with a single link to it.
+
 - Add a "What I'm learning" section after Worlds (Catalan, Mandarin, drone flying), and host copies of the Catalan and Mandarin courses at /learning/catalan/ and /learning/mandarin/ (lesson 0 is each index; lessons link to each other; progress stays in the visitor's browser).
 
 - Remove the /ciis redirect to the CIIS course WhatsApp group.
